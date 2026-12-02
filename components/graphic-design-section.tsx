@@ -19,9 +19,9 @@ export function GraphicDesignSection({ projects }: { projects: Project[] }) {
   // staggered row of 4:5 cards, newest first.
   const grid = projects.length >= 3;
   const four = projects.length % 4 === 0;
-  // Counts like 5 or 8 that do not divide into rows of three: the newest two
-  // lead as a wider pair, the rest follow three across.
-  const lead = grid && !four && projects.length % 3 === 2 ? 2 : 0;
+  // Counts that do not divide into rows of three or four: the newest two (5, 11)
+  // or four (7, 10) lead as wider pairs, the rest follow three across.
+  const lead = !grid || four ? 0 : [0, 4, 2][projects.length % 3];
   const ordered = grid ? projects : [...tall, ...wide];
 
   return (
@@ -57,7 +57,7 @@ export function GraphicDesignSection({ projects }: { projects: Project[] }) {
               ? four
                 ? `md:col-span-6 lg:col-span-3 ${i % 2 === 1 ? "lg:mt-20" : ""}`
                 : i < lead
-                  ? `md:col-span-6 ${i === 1 ? "lg:mt-24" : ""}`
+                  ? `md:col-span-6 ${i % 2 === 1 ? "lg:mt-24" : ""}`
                   : `md:col-span-6 lg:col-span-4 ${(i - lead) % 3 === 1 ? "lg:mt-24" : (i - lead) % 3 === 2 ? "lg:mt-12" : ""}`
               : ordered.length === 1
                 ? "md:col-span-8 md:col-start-3"

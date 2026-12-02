@@ -253,6 +253,56 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "beyond-visibility",
+    title: "Beyond Visibility — Issue 01",
+    subtitle: "Identity, fragmented in three frames.",
+    context: "Personal experimental editorial poster",
+    date: "2026-12-02",
+    categories: ["Poster & Print Design", "Photo Manipulation"],
+    kind: "design",
+    format: "4:5",
+    duration: 0,
+    summary:
+      "An experimental editorial poster: a graphite, leather-like surface with three rounded windows cut through it, each revealing one slice of a portrait — eyes, nose, lips. The title is pressed into the surface in a tall display serif. Built in Photoshop as a layered, print-size file.",
+    role: ["Art direction", "Poster design", "Photo manipulation", "Typography"],
+    tools: ["Photoshop"],
+    credits: [
+      "Original photograph: Andrey Zvyagintsev / Unsplash",
+      "Type: Scotch Display Compressed, Segoe UI Semibold",
+      "Print size: 3600 × 5400 at 300 ppi (12 × 18 in)",
+    ],
+    media: design(
+      "beyond-visibility",
+      {
+        width: 2000,
+        height: 3000,
+        alt: "Beyond Visibility poster: a dark graphite textured card with the words BEYOND and VISIBILITY pressed into it, and three staggered rounded windows showing a woman's eyes, nose and red lips",
+      },
+      "Beyond Visibility: three staggered windows in a graphite surface reveal a woman's eyes, nose and red lips",
+      [
+        "Photo to poster: the original studio photograph beside the finished graphite poster",
+        "Three colour versions: the red and blue duotone, the natural face on a split-lit surface, and the final graphite",
+        "Detail: the nose and lips windows up close, with depth shadow along the cut edges and the red lips as the strongest colour",
+        "Detail: BEYOND debossed into the textured surface above the eyes",
+      ],
+      "jpg",
+    ),
+    story: {
+      overview:
+        "Beyond Visibility is a poster for an imagined experimental editorial series. A portrait sits behind a heavy graphite surface, and three windows decide how much of it you are allowed to see.",
+      challenge:
+        "Hide most of a face and keep it instantly readable. The surface had to feel like a real material with real cuts in it, the title had to belong to that material, and the portrait had to stay natural inside such a dark frame.",
+      concept:
+        "Identity, fragmented in three frames. Eyes, nose and lips each get their own window, and the windows slide out of line with each other while the face behind them stays perfectly still — broken up, but never distorted.",
+      edit:
+        "Three identical pill-shaped windows step right, then left, down the centre of a rounded card on black. The title splits around them, BEYOND above and VISIBILITY below, with small editorial lines in the four corners. A depth shadow inside each window and a thin light on the cut edge push the portrait behind the surface.",
+      motion:
+        "The title is set in Scotch Display Compressed, a tall high-contrast serif, at one shared cap height, then debossed with a downward bevel, an inner shadow and a highlight on the lower lip, so the texture runs through the letters. The issue line, series name, caption and date are set small and tracked out in Segoe UI Semibold.",
+      color:
+        "The poster went through three versions in the same layered structure. It began as a red and cyan duotone, moved to a natural face with the split lighting kept on the surface only, and ended in graphite with the coloured light and speckle switched off. Curves warm the skin and cool the shadows, a saturation trim keeps it natural, and against the grey surface the red lips become the one loud colour. Micro-dot stipple and film grain finish the surface.",
+    },
+  },
+  {
     slug: "frosted-reveal",
     title: "Clarity Unveiled — Frosted Reveal",
     subtitle: "Look closer. The detail never lies.",
