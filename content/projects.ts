@@ -253,6 +253,56 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "zestra-energy-ad",
+    title: "ZESTRA — Feel the Energy",
+    subtitle: "Fuel your every moment.",
+    context: "Concept product ad for ZESTRA, a fictional energy drink",
+    date: "2026-12-02",
+    categories: ["Poster & Print Design", "Photo Manipulation"],
+    kind: "design",
+    format: "4:5",
+    duration: 0,
+    summary:
+      "A product ad for ZESTRA, a concept energy drink in Blood Orange × Mango: a blank aluminium can turned into a finished, branded product, set on a glossy white pedestal with fresh fruit against a bright turquoise studio. Built in Photoshop as a layered 2400 × 3000 file.",
+    role: ["Art direction", "Advertising design", "Packaging design", "Photo compositing"],
+    tools: ["Photoshop"],
+    credits: [
+      "ZESTRA is a fictional brand created for this concept",
+      "Type: Gotham Bold, Gotham Medium",
+      "Format: 2400 × 3000 at 300 ppi (4:5)",
+    ],
+    media: design(
+      "zestra-energy-ad",
+      {
+        width: 2400,
+        height: 3000,
+        alt: "ZESTRA energy drink ad: a white, orange and red can with condensation on a glossy white pedestal, blood orange slices and mango either side, floating slices on a turquoise background, under the headline FEEL THE ENERGY.",
+      },
+      "ZESTRA ad: a white and orange energy drink can with blood orange and mango on a turquoise background",
+      [
+        "Source images to ad: the blank can and fruit images beside the finished ZESTRA ad",
+        "Detail: the can label, condensation droplets and the New Flavor badge",
+        "Detail: the blood orange slice on the pedestal, beside the orange-to-red label wave",
+        "The layer build: the final ad beside its eight Photoshop groups, from background to film grain",
+      ],
+      "jpg",
+    ),
+    story: {
+      overview:
+        "A launch ad for a new flavour from ZESTRA, an energy drink invented for this concept. One 4:5 frame introduces the can, the flavour and the feeling.",
+      challenge:
+        "Start with a blank metal can and separate fruit images, each lit differently, and make them read as one product shot: one light direction, one surface, one colour world, with the can as the clear hero.",
+      concept:
+        "Cold against warm. A cool turquoise studio makes the hot colours of blood orange and mango feel brighter, and the same gradient runs through the label, so the drink looks like it was poured from the fruit beside it.",
+      edit:
+        "The can stands on the centre line and takes up just over half the height of the poster. Fruit sits in two groups at its base to form a stable triangle, while four floating slices, blurred by different amounts, add depth and movement. The headline sits above, the tagline and flavour below, and a faint oversized ZESTRA runs behind the can.",
+      motion:
+        "Everything is set in Gotham. FEEL THE ENERGY. carries the weight in bold, and the brand, tagline and flavour lines are small and widely tracked around it. The can repeats the system at packaging scale: wordmark, short orange rule, flavour, descriptor and volume, with a tilted New Flavor badge breaking the symmetry.",
+      color:
+        "Eight groups. The can was cut out with Select Subject, desaturated and lifted to a matte white, then given a mango-to-blood-orange wave, condensation, a softbox highlight, a warm left edge and a cyan rim on the right. Ambient and contact shadows and a soft reflection sit it on the pedestal. A warm-left, cool-right soft-light split, vibrance, contrast and a light film grain tie everything together.",
+    },
+  },
+  {
     slug: "beyond-visibility",
     title: "Beyond Visibility — Issue 01",
     subtitle: "Identity, fragmented in three frames.",
