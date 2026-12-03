@@ -82,7 +82,7 @@ export function GraphicDesignSection({ projects }: { projects: Project[] }) {
                   <div className="mt-5 flex items-start justify-between gap-6">
                     <div className="min-w-0">
                       <p className="label text-dim">{p.categories[0]}</p>
-                      <h3 className={`display mt-2 text-bone ${i < lead ? "text-[clamp(1.9rem,3.4vw,2.9rem)]" : grid ? (four ? "text-[clamp(1.6rem,2vw,2rem)]" : "text-[clamp(1.7rem,2.6vw,2.4rem)]") : "text-[clamp(1.9rem,4vw,2.9rem)]"} transition-colors group-hover:text-signal`}>
+                      <h3 className={`display mt-4 text-bone ${i < lead ? "text-[clamp(1.9rem,3.4vw,2.9rem)]" : grid ? (four ? "text-[clamp(1.6rem,2vw,2rem)]" : "text-[clamp(1.7rem,2.6vw,2.4rem)]") : "text-[clamp(1.9rem,4vw,2.9rem)]"} transition-colors group-hover:text-signal`}>
                         {p.title}
                       </h3>
                       <p className="mt-2 max-w-md text-bone/70">{p.subtitle}</p>

@@ -56,9 +56,9 @@ export function LineReveal({
     : { whileInView: "shown", viewport: { once: true, margin: "0px 0px -10% 0px" } };
   return (
     <Tag id={id} className={className}>
-      <motion.span className="block" initial="hidden" {...trigger}>
+      <motion.span className="flow-root" initial="hidden" {...trigger}>
         {lines.map((line, i) => (
-          <span key={i} className="block overflow-hidden pb-[0.06em] -mb-[0.06em]">
+          <span key={i} className="block overflow-hidden pb-[0.06em] -mb-[0.06em] pt-[0.3em] -mt-[0.3em]">
             <motion.span
               className={`block ${lineClassName ?? ""}`}
               variants={{

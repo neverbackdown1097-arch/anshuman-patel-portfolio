@@ -253,6 +253,56 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "citrea-glow",
+    title: "CITRÉA — Glow",
+    subtitle: "Your daily dose of radiance.",
+    context: "Concept skincare poster for CITRÉA Skin Lab, a fictional brand",
+    date: "2026-12-03",
+    categories: ["Poster & Print Design", "Photo Manipulation"],
+    kind: "design",
+    format: "9:16",
+    duration: 0,
+    summary:
+      "A vertical campaign poster for CITRÉA Skin Lab, a concept skincare brand: a vitamin C and niacinamide serum standing in front of an oversized GLOW, with oranges and aloe in warm window light. Built in Photoshop as a layered 1080 × 1920 file with live type.",
+    role: ["Art direction", "Poster design", "Label design", "Compositing"],
+    tools: ["Photoshop"],
+    credits: [
+      "CITRÉA Skin Lab is a fictional brand created for this concept; product claims are illustrative",
+      "Type: Anton, Acumin Pro Extra Condensed, Segoe UI",
+      "Format: 1080 × 1920 (9:16)",
+    ],
+    media: design(
+      "citrea-glow",
+      {
+        width: 1080,
+        height: 1920,
+        alt: "CITRÉA Skin Lab poster: a glass dropper bottle of vitamin C and niacinamide serum in front of the giant word GLOW, with orange halves and aloe on a burnt-orange background, under the headline CLARIFY. BRIGHTEN. ILLUMINATE.",
+      },
+      "CITRÉA poster: a serum bottle in front of the giant word GLOW on a warm orange background",
+      [
+        "Plate to poster: the blank-label image plate beside the finished CITRÉA poster",
+        "Detail: the CITRÉA label set on the bottle's paper texture",
+        "Detail: orange halves and aloe with water droplets, below the GLOW lettering",
+        "The layer build: the final poster beside its ten Photoshop groups, from background to color grading",
+      ],
+      "jpg",
+    ),
+    story: {
+      overview:
+        "A 9:16 campaign poster for a radiance serum from CITRÉA Skin Lab, a brand invented for this concept. One word, one bottle and one colour carry the idea.",
+      challenge:
+        "Fit a headline, a product, its ingredients, four benefits and a sign-off into a narrow vertical frame without losing the single message: glow.",
+      concept:
+        "Let the type live in the same light as the product. GLOW spans the frame behind the bottle, catches the palm shadow and takes the bottle's cast shadow, so it reads as part of the set instead of a caption on top of it.",
+      edit:
+        "Everything hangs on 64-pixel side margins. The headline sits top left, GLOW fills the middle, and the bottle stands right of centre, overlapping the O and W. Oranges and aloe balance it from the lower left, while the actives and benefits fill the quiet space around the base.",
+      motion:
+        "GLOW is set in Anton and scaled to the full width between the margins. Acumin Pro Extra Condensed Bold handles the headline, actives and tagline; Segoe UI carries the brand and supporting lines. The label repeats the system in Multiply, so the lettering picks up the paper's own shading.",
+      color:
+        "Ten groups. The bottle, oranges and aloe are smart objects with editable masks, so the type can sit between background and product. A burnt-orange gradient deepens the top, then a sunlight bloom, vignette, light warm tone, vibrance and a gentle contrast curve finish a palette of burnt orange, cream and espresso.",
+    },
+  },
+  {
     slug: "zestra-energy-ad",
     title: "ZESTRA — Feel the Energy",
     subtitle: "Fuel your every moment.",
