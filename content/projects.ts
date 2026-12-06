@@ -253,6 +253,52 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "codevibe-validate-first",
+    title: "Validate First",
+    subtitle: "Build the right thing. Then build it right.",
+    brand: "Codevibe",
+    context: "Social reel for Codevibe",
+    date: "2026-12-03",
+    categories: ["Motion Graphics Design", "Kinetic Typography", "Social Media Videos"],
+    format: "9:16",
+    duration: 21,
+    summary:
+      "A 21-second vertical reel for Codevibe that argues one idea: validate before you build. A CB Insights statistic, a puzzle piece that doesn't fit and a dart that does, cut to a 120 BPM house track.",
+    role: ["Script", "Motion design", "Kinetic typography", "Illustration animation", "Sound design"],
+    tools: ["Remotion", "React"],
+    credits: [
+      "Statistic: CB Insights, analysis of 111 startup post-mortems (source shown on screen)",
+      "Footage: Pexels videos 8632599 and 8632602",
+      "Photos: Unsplash (Wanted), Pexels 4307704 (Used) and 4199524 (Paid for)",
+      "Music: \"Deep Tech House Short\" by alexzavesa, Pixabay, re-edited to 21 seconds",
+      "Sound effects: Pixabay",
+      "Type: Space Grotesk, Inter, JetBrains Mono",
+      "Logo: Codevibe's official mark",
+    ],
+    media: media("codevibe-validate-first", "VALIDATE FIRST. in bold navy and blue type above a teal check mark on a light grid", [
+      "35% said nobody needed what they built — a grid of 111 squares with the matching share lit in blue, sourced to CB Insights",
+      "Not bad code. Not bad design. The wrong problem. — a blue puzzle piece bouncing off a triangular slot",
+      "Then your product gets Wanted, Used and Paid for — rising 3D bars above three photo cards",
+      "Great products aren't luck. They're tested bets. — a dart in the bullseye of a navy and blue target",
+    ]),
+    story: {
+      overview:
+        "A short social reel for Codevibe, a software studio. It makes one argument to founders before they spend money on a build: check that people want it first.",
+      challenge:
+        "Turn advice that sounds obvious into something that stops the scroll, backed by a real number, in about 20 seconds and readable with the sound off.",
+      concept:
+        "Start with a provocation, prove it, then flip it. \"Stop building your app\" interrupts a progress bar at 87 percent. CB Insights' study of 111 failed startups supplies the proof: 35 percent said nobody needed what they built. The cause isn't bad code or bad design but the wrong problem, so the answer is to validate first, and the reel ends on the difference between luck and a tested bet.",
+      edit:
+        "Nine beats in 21 seconds: hook, authority, number, twist, concept, payoff, reframe, punchline and end card. Scenes overlap rather than cut, and every change sits on the 120 BPM grid, with three designed transitions (a slab sweep, a disc that collapses into a line and a burst of stars) carrying the bigger turns.",
+      motion:
+        "Each line has a matching object. 111 squares fill in and the 35 percent light up blue while the number counts. A puzzle piece squashes and bounces off a slot it can't fit, a check mark pops for VALIDATE FIRST, bars rise with Wanted, Used and Paid for, a die tumbles for luck and a dart lands in the bullseye. All of it is animated in code with Remotion, with springs and squash-and-stretch on every hit.",
+      sound:
+        "A 120 BPM house track, re-edited to 21 seconds so its drop meets the end card, kept under sparse effects: pops for the words, whooshes on transitions, a run of ticks while the number counts, a thud on the wrong problem and a riser into the logo.",
+      color:
+        "A warm off-white grid with Codevibe navy for weight and its blue and teal for emphasis. Small coral, amber, violet and pink shapes add energy but never carry meaning.",
+    },
+  },
+  {
     slug: "citrea-glow",
     title: "CITRÉA — Glow",
     subtitle: "Your daily dose of radiance.",
