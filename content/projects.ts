@@ -253,6 +253,51 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "codevibe-crm-short",
+    title: "Connected Travel CRM",
+    subtitle: "One customer. Nine connected tools. One automated workflow.",
+    brand: "Codevibe",
+    context: "YouTube Short for Codevibe",
+    date: "2026-12-08",
+    categories: ["Motion Graphics Design", "SaaS & Product Videos", "Social Media Videos"],
+    format: "9:16",
+    duration: 45,
+    summary:
+      "A 45-second vertical product film for Codevibe that walks one travel customer through a connected CRM: lead captured, itinerary sent, call scored by AI, payment, contract and reminders handled on their own. Built entirely in After Effects from code, in 3D, cut on a 120 BPM grid.",
+    role: ["Script", "Motion design", "UI animation", "3D camera", "Sound design", "Voiceover direction"],
+    tools: ["After Effects", "ExtendScript", "Node.js"],
+    credits: [
+      "Interface: illustrative UI designed for the film, labelled on screen as a case-study demo",
+      "Time figures: case-study estimates of by-hand steps, labelled on screen as not a measured client result",
+      "Music: original 120 BPM synth score, composed and rendered in code for this film",
+      "Voiceover: synthetic voice (Microsoft Andrew Multilingual)",
+      "Type: Poppins, Inter, JetBrains Mono",
+      "Logo: Codevibe's official mark",
+    ],
+    media: media("codevibe-crm-short", "ONE AUTOMATED WORKFLOW. above a customer record linked to nine tool nodes on a deep navy background", [
+      "EVERY LEAD. CAPTURED AUTOMATICALLY. — an Instagram ad card feeding a new CRM lead that is assigned to an agent and welcomed on WhatsApp",
+      "EVERY CALL. TRANSCRIBED. ANALYSED. SCORED. — a call card, a live waveform, a Hindi transcript with its English line and an 82/100 call score",
+      "PAYMENTS TRIGGER CONTRACTS. — a paid instalment card followed by a five-step chain from payment to signed, stored contract",
+      "1.2 HOURS struck through in coral above 4 MINUTES in teal — estimated admin time per customer",
+    ]),
+    story: {
+      overview:
+        "A YouTube Short for Codevibe, a software studio, showing what a connected CRM does for a travel business. It follows one customer, Priya, from the first ad tap to a signed contract.",
+      challenge:
+        "Explain nine integrations and a whole sales pipeline in 45 seconds without turning into a feature list, keep every screen readable on a phone, and stay honest: the interface is illustrative and the time saving is an estimate, so both had to be labelled on screen.",
+      concept:
+        "Chaos, then one thread. The film opens on spreadsheets, WhatsApp Web, a dialer and payment sheets scattered in 3D space with a cursor jumping between them. One question interrupts it, the windows collapse into nine labelled nodes around a single customer record, and from there every scene is one step of the same customer's journey.",
+      edit:
+        "Seven scenes on a 120 BPM grid: hook, one customer, lead capture, itinerary and calls, payments and reminders, before-and-after, and the brand ending. Scenes hand over with designed moves instead of cuts — a push left, a lift up, a blue-and-navy panel wipe — and the voiceover was timed line by line into windows on that grid.",
+      motion:
+        "Everything was built by script in After Effects: a single ExtendScript file lays out every card, chip, button and headline and bakes every curve frame by frame. Cards flip in from depth on 3D rigs under a moving camera, data pulses travel along the connection lines, a lead name types on, buttons press, a waveform records and settles, the call score ring fills and the 72 minutes count down to 4.",
+      sound:
+        "An original 120 BPM score written and rendered in code (kick, bass, pads and arpeggios) with UI sound design on the same timing — clicks, blips and sweeps for each interaction. The voiceover is ducked in over the music and the mix is mastered to -14 LUFS for YouTube.",
+      color:
+        "Codevibe's deep navy with its blue and teal for emphasis. Each tool gets its own accent — green for WhatsApp, coral for calls, amber for contracts — so the eye can follow a step without reading a label.",
+    },
+  },
+  {
     slug: "codevibe-validate-first",
     title: "Validate First",
     subtitle: "Build the right thing. Then build it right.",
