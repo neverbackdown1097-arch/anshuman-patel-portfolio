@@ -253,6 +253,48 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "motion-that-sells",
+    title: "Motion That Sells",
+    subtitle: "Your brand deserves more than static.",
+    context: "Self-initiated promo film",
+    date: "2026-12-11",
+    categories: ["Motion Graphics Design", "3D Animation", "Kinetic Typography"],
+    format: "16:9",
+    duration: 30,
+    summary:
+      "A 30-second 4K promo for my own motion work, made for founders and creative directors. Kinetic type turns into a live SaaS dashboard, the dashboard's last data point becomes a glass-and-chrome 3D sculpture, and it all lands on one line: Motion That Sells. Built in code with HTML, GSAP and three.js.",
+    role: ["Concept", "Script", "Motion design", "3D design", "Kinetic typography", "Sound design"],
+    tools: ["HyperFrames", "GSAP", "three.js"],
+    credits: [
+      "Dashboard: \"Northline\", a fictional SaaS product designed for the film",
+      "Sound effects: Pixabay",
+      "Type: Space Grotesk, Inter",
+      "Rendered at 3840 × 2160, 30 fps",
+    ],
+    media: media("motion-that-sells", "MOTION THAT SELLS in white and blue type beside a glass and chrome sphere inside thin chrome rings, with a teal Available for projects dot", [
+      "The Northline dashboard after the switch to Annual: revenue, users and trial KPIs, a rising revenue line, weekly bars and a 72% activation ring",
+      "The 3D hero: a faceted glass shell around a chrome core inside three chrome gyroscope rings, lit by blue studio strips",
+      "The split: rings align into a single band as the glass shell breaks into blue facets around the chrome core",
+      "EVERY FRAME WITH INTENT. — left-aligned editorial type with INTENT. filled in electric blue above a thin rule",
+    ]),
+    story: {
+      overview:
+        "Motion That Sells is a self-initiated promo for my motion design work. In 30 seconds, a founder or creative director should come away thinking this person makes products look expensive, and then read \"Available for projects.\"",
+      challenge:
+        "Show product UI, 3D and kinetic typography in one short film without it feeling like a sampler. Every shot had to lead into the next, the film had to work with no music bed, and a written list of clichés was banned up front: generic fade-and-slide on everything, text that drifts after it lands, pulsing loops, lens flares, HUD brackets and centring every shot.",
+      concept:
+        "The object becomes the world. The full stop of \"STATIC.\" grows into a blue disc that floods the frame, the dashboard assembles out of that blue, the chart's last data point turns into a glowing particle, the particle explodes and converges into a 3D sculpture, and the sculpture returns small beside the final title.",
+      edit:
+        "Five shots in 30 seconds: hook, product, 3D, kinetic type and finale. There are no plain cuts. Each hand-off is a designed transform: a flood, a punch-in on a data point, a white-blue flash, a cube roll and a whip with horizontal blur. The final frame holds for more than two seconds so the line can be read.",
+      motion:
+        "Arrivals use expo and power4 ease-outs, camera moves use power2 in-out, and exits run 40 to 50 percent shorter than entrances. Springs are used only on card positions, never on opacity or colour. Letters stagger by one frame, words by 0.08 seconds and cards by 0.07. The dashboard's KPIs roll, the chart redraws when the cursor switches to Annual, and a slot word cycles SaaS launches, product demos, brand films and pitch decks before landing on BRANDS THAT SCALE. The 3D studio is a seeded three.js scene: 1,800 particles, a glass icosahedron with real transmission around a chrome core, three gyroscope rings, and an environment that rotates so the highlights sweep while the object stays still. Every frame is calculated from time alone, so the render is exact at 4K.",
+      sound:
+        "No music bed, by design. Every sound is tied to something on screen: a riser into an impact on STATIC., whooshes on the flood and the punch-in, soft pops for the card groups, a click for the cursor, a cinematic swell into a bass hit on the 3D split, ticks on the slot word and a final bass hit as the title lands.",
+      color:
+        "A deep navy ground falling off to near-black, with 3 percent film grain and a light vignette. Off-white type and a muted blue-grey for secondary text. Electric blue carries one meaning per shot, and teal appears only on live, positive states: the chart's up-tick and the Available dot.",
+    },
+  },
+  {
     slug: "slit-portrait",
     title: "Slit Portrait",
     subtitle: "Seen in slices. Still looking back.",
