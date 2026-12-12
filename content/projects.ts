@@ -253,6 +253,55 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "slit-portrait",
+    title: "Slit Portrait",
+    subtitle: "Seen in slices. Still looking back.",
+    context: "Personal experimental portrait poster",
+    date: "2026-12-12",
+    categories: ["Poster & Print Design", "Photo Manipulation"],
+    kind: "design",
+    format: "4:5",
+    duration: 0,
+    summary:
+      "An editorial portrait poster that hides a face behind 31 black, blade-like strips. The strips rise in an arch, swell and pinch along their length, and thin out across the eyes so the gaze still comes straight through. Generated in code at print size from a single studio photograph.",
+    role: ["Art direction", "Poster design", "Photo manipulation", "Generative design"],
+    tools: ["Python", "NumPy", "Pillow"],
+    credits: [
+      "Original photograph: Unsplash (photo POtlM7Oa0mE)",
+      "Print size: 3600 × 5400 at 300 ppi (12 × 18 in)",
+    ],
+    media: design(
+      "slit-portrait",
+      {
+        width: 2000,
+        height: 3000,
+        alt: "Slit Portrait poster: a woman with red lips and blue eyes on an ivory background, covered by tall black tapering strips that rise in an arch, thinner across her eyes",
+      },
+      "Slit Portrait: a portrait seen between tall black tapering strips, with the eyes and red lips showing through",
+      [
+        "Photo to poster: the original studio photograph beside the finished slit poster",
+        "Detail: the strips narrow across the eye line so both eyes read clearly between them",
+        "Detail: the red lips between the blades, with the strips swelling and pinching along their length",
+        "Detail: the outer strips start lower and taper to sharp points, forming the arch around the head",
+      ],
+      "jpg",
+    ),
+    story: {
+      overview:
+        "Slit Portrait is a personal poster study: how much of a face can you cover and still meet its eyes?",
+      challenge:
+        "Cover most of a portrait with solid black and keep it calm, elegant and instantly readable. The strips had to feel drawn, not stamped, stay razor-sharp at print size, and never land on the eyes.",
+      concept:
+        "Blinds that look like blades. Thirty-one vertical strips stand in front of the portrait like a slatted screen, but each one tapers to a point and swells like a brush stroke, so the screen feels alive rather than mechanical. The centre strips reach the top of the frame and the outer ones start lower, building an arch that echoes the shape of the head.",
+      edit:
+        "The photograph is cropped to 2:3 around the face and pushed in so the portrait fills about 80 percent of the frame. The strips run between 9.5 and 90.5 percent of the width with a slight irregularity in spacing, start on a steep arch, taper to a point at the top and keep going to the bottom edge.",
+      motion:
+        "Every strip is built in code rather than drawn. Each gets its own width, one or two pinches along its length and a sharp tip, and all of them thin by up to 55 percent where they cross the eye line, so the gaze reads through. The edges are calculated exactly per pixel, which keeps every point crisp and anti-aliased at 3600 × 5400.",
+      color:
+        "A warm grade moves the cool grey studio backdrop towards ivory and beige while keeping the skin natural, with a gentle S-curve for contrast and a fine film grain so the print reads like film. The strips are a soft near-black rather than pure black, which leaves the red lips and blue eyes as the only strong colours.",
+    },
+  },
+  {
     slug: "codevibe-crm-short",
     title: "Connected Travel CRM",
     subtitle: "One customer. Nine connected tools. One automated workflow.",
