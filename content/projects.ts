@@ -253,6 +253,47 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "the-future-is-in-motion",
+    title: "The Future Is in Motion",
+    subtitle: "Make ideas impossible to ignore.",
+    context: "Self-initiated 3D promo film",
+    date: "2026-12-14",
+    categories: ["3D Animation", "Motion Graphics Design", "Cinematic Storytelling"],
+    format: "16:9",
+    duration: 45,
+    summary:
+      "A 45-second 3D promo film built around one invented object, a chrome and glass sphere called KERNEL ONE. It wakes from a single point of light, blooms open, thinks, shatters, re-forms from liquid chrome ribbons and finally becomes a logo-like emblem, carrying the line \"Make ideas impossible to ignore.\" Modelled, animated and rendered in Blender, with an original score.",
+    role: ["Concept", "3D design and animation", "Look development", "Kinetic typography", "Compositing", "Music and sound design"],
+    tools: ["Blender", "Python", "Node.js"],
+    credits: [
+      "KERNEL ONE: a fictional object designed for the film",
+      "Interface panels: illustrative UI designed for the film",
+      "Music and sound design: original 120 BPM score, composed and synthesised in code for this film",
+      "Type: Inter",
+      "Rendered in Blender Cycles at 1920 × 1080, 30 fps",
+    ],
+    media: media("the-future-is-in-motion", "KERNEL ONE, a dark chrome sphere split by glowing blue seams, with a ring of glass and light around its middle", [
+      "IMAGINATION HAD NO LIMITS? The sphere blooms open into floating chrome petals around a glowing wireframe core",
+      "DESIGNED TO THINK. Holographic interface panels and a live node map lit in cyan around the core",
+      "After the explosion, the fragments re-form as spiralling ribbons of liquid chrome",
+      "The showreel section: a spiked ferrofluid ring, one of six short material and simulation studies",
+    ]),
+    story: {
+      overview:
+        "The Future Is in Motion is a self-initiated promo film about what motion design does for an idea. Instead of showing products, it follows one object through six scenes, from a spark to a finished mark.",
+      challenge:
+        "Show range in 45 seconds without it turning into a random montage. Hard-surface modelling, simulation, interface design, kinetic type and look development all had to appear, and the film still had to feel like one continuous story with one main character.",
+      concept:
+        "One object, one life. KERNEL ONE starts as a single point of light and asks \"What if.\" It blooms open (IMAGINATION HAD NO LIMITS?), shows its inner workings (DESIGNED TO THINK. BUILT TO INSPIRE.), breaks apart (BEYOND ORDINARY.), re-forms from liquid chrome, and runs through a mini showreel of product, typography, simulation, interface, composition and material shots. In the end it flattens into an emblem above the line \"Make ideas impossible to ignore.\"",
+      edit:
+        "Six scenes cut to a 120 BPM score, one beat every 15 frames. Three moments of total silence, just before the WHAT IF card, the explosion and the final emblem, give the biggest hits room to land. The showreel section switches shots every 45 frames, and each shot is labelled like a chapter.",
+      motion:
+        "Every scene is built from a Python script in Blender, each one starting from the end of the last, so the object, materials and lighting carry through without a seam. The explosion uses Voronoi fracture done in code and a single Geometry Nodes tree that turns the debris into particles and then into six liquid chrome ribbons. The final shot uses a dolly zoom from 50 to 135 mm while the sphere flattens into the emblem. The type is animated separately in HTML with scan reveals and a cyan leading edge, then composited over the renders.",
+      color:
+        "Rendered in Cycles with the AgX Medium High Contrast view: near-black space, polished chrome and dark glass, with one electric blue and a touch of cyan for the seams, data and light. The score moves from D minor to D major on the final emblem, so the colour and the music resolve at the same moment.",
+    },
+  },
+  {
     slug: "saas-launch-fix-ep01",
     title: "SaaS Launch Fix: Episode 01",
     subtitle: "Same product. One version gets skipped. The other gets watched.",
