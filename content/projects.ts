@@ -253,6 +253,98 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "saas-launch-fix-ep01",
+    title: "SaaS Launch Fix: Episode 01",
+    subtitle: "Same product. One version gets skipped. The other gets watched.",
+    context: "Self-initiated series, episode 01",
+    date: "2026-12-14",
+    categories: ["Motion Graphics Design", "SaaS & Product Videos", "Kinetic Typography"],
+    format: "16:9",
+    duration: 50,
+    summary:
+      "The first episode of a short educational series on SaaS launch videos. In 50 seconds it shows four fixes on one product, a fictional analytics app called Pulseboard: start with the result, zoom to the one click, let the UI build itself, and put the message in the type. It ends on a side-by-side before and after.",
+    role: ["Script", "Motion design", "UI design", "Kinetic typography", "Sound design", "Music"],
+    tools: ["HyperFrames", "GSAP", "Node.js"],
+    credits: [
+      "Product: Pulseboard is a fictional concept product, labelled on screen as a concept",
+      "Figures: sample data, labelled on screen as SAMPLE DATA",
+      "Music: original 115 BPM electronic bed, composed and rendered in code for this film",
+      "Voiceover: synthetic voice (Microsoft Prabhat, en-IN)",
+      "Sound effects: Pixabay",
+      "Type: Anton, Inter, JetBrains Mono",
+      "Rendered at 1920 × 1080, 60 fps; also cut for 9:16 and 4:5",
+    ],
+    media: media("saas-launch-fix-ep01", "THIS IS WHY YOUR SAAS LAUNCH VIDEO GETS SKIPPED. over a frozen, greyed-out screen recording with an orange playhead", [
+      "FIX 01, START WITH THE RESULT: a +38% weekly growth card circled in orange beside the Generate report button",
+      "FIX 02, ZOOM TO THE ONE CLICK: the view pushed in to 340% on a green Report ready button, the rest blurred away",
+      "FIX 03, LET THE UI BUILD ITSELF: the Pulseboard dashboard assembling on its own in 3D, with no cursor",
+      "BEFORE / AFTER, SAME PRODUCT. SAME FEATURES.: a grey login recording marked SKIPPED beside the animated version",
+    ]),
+    story: {
+      overview:
+        "SaaS Launch Fix is a self-initiated series of short videos about making software launch videos that people actually watch. Episode 01 covers four fixes in under a minute and is itself built with those fixes.",
+      challenge:
+        "Most launch videos are a screen recording that opens on a login page. The film had to show why that fails and how to fix it in 50 seconds, on one product, so viewers could see the same features go from skippable to watchable.",
+      concept:
+        "An editing timeline is the stage. The film opens on a dull screen recording that freezes as an orange playhead slams down at one second, then every fix plays out in front of a timeline that keeps running along the bottom. Each fix gets a numbered tag, a big headline and a one-line note, and it changes the product shot it describes.",
+      edit:
+        "Everything is cut on a 115 BPM grid, with every scene change on a beat: a 3-second hook, the setup, four fixes of about eight seconds each, a six-second before and after, and the sign-off. The voiceover is placed line by line inside each scene, and burned-in captions highlight the word being spoken, so the film works with the sound off.",
+      motion:
+        "The scenes are HTML and GSAP, rendered with HyperFrames at 60 fps. Fix one cuts the login screen away and lands on the result card. Fix two pushes the camera in to 340 percent on the one button that matters. Fix three deletes the cursor and lets the dashboard assemble itself in 3D, card by card. Fix four turns the message into kinetic type that slams in on the beat. The sound design stays sparse: soft whooshes on the wipes, one click on the key button, and a bass hit on the freeze.",
+      color:
+        "Near-black backgrounds with one hot orange for tags, the playhead and key words, so the eye always knows where to go. The product UI keeps its own cool violet and green palette, and the before footage is greyed out so the after reads instantly.",
+    },
+  },
+  {
+    slug: "double-exposure",
+    title: "Double Exposure",
+    subtitle: "One face, seen twice.",
+    context: "Personal photo manipulation study",
+    date: "2026-12-14",
+    categories: ["Photo Manipulation", "Poster & Print Design"],
+    kind: "design",
+    format: "4:5",
+    duration: 0,
+    summary:
+      "A cinematic double-exposure portrait built in Photoshop from a single studio photograph. The same face appears twice: once cool and close in electric blue, once huge and glowing red behind her, screened into the fog so the two exposures share one frame.",
+    role: ["Art direction", "Photo manipulation", "Colour grading", "Compositing"],
+    tools: ["Photoshop"],
+    credits: [
+      "Original photograph: Behrouz Sasani on Unsplash",
+      "Canvas: 4000 × 5000 px, 11 layers",
+    ],
+    media: design(
+      "double-exposure",
+      {
+        width: 2000,
+        height: 2500,
+        alt: "Double Exposure poster: a woman with dark hair and a polka-dot blouse lit in deep blue, resting a hand at her cheek, with a giant red-lit close-up of her own face glowing behind her on the left",
+      },
+      "Double Exposure: a blue-lit portrait of a woman in front of a giant red-lit close-up of her own face",
+      [
+        "Photo to poster: the original warm studio photograph beside the finished blue and red double exposure",
+        "Detail: the blue portrait, with the eyes and the hand at her cheek kept sharp",
+        "Detail: the giant red exposure behind her, with skin texture and a lit eye showing through the screen blend",
+        "Detail: where the two exposures meet, red light spilling over the polka-dot collar into the blue",
+      ],
+      "jpg",
+    ),
+    story: {
+      overview:
+        "Double Exposure is a personal Photoshop study: one portrait, used twice, to show a person and the way she is remembered at the same time.",
+      challenge:
+        "Make a double exposure from a single photo. With only one face to work with, the two exposures had to feel like different moments rather than a copy pasted behind itself, and the eyes of both had to stay readable.",
+      concept:
+        "Close and far, cold and warm. The real portrait sits in front in cool blue, calm and composed. Behind her, the same face is blown up far past the frame and lit red, so it reads as a memory or a reflection rather than a second person.",
+      edit:
+        "The front portrait sits right of centre with room for the larger face on the left. The red exposure is the same photograph scaled to more than twice the size, placed so its eyes sit just above and beside hers and screened over a blue lit backdrop and soft fog. A falloff layer fades her body into black at the bottom, so the poster ends in shadow instead of a hard crop.",
+      motion:
+        "The file is built as 11 named layers: background, blue backdrop light, atmospheric fog, the blue portrait, two red rim lights on the jaw and neck in Linear Dodge, a body falloff, the giant red face and a red bloom in Screen, a multiply vignette and an overlay film grain. Keeping each light on its own layer made it possible to balance the two exposures by opacity alone.",
+      color:
+        "The warm studio photograph is pushed into two colours. The front exposure is a deep electric blue with lifted blacks, and the back exposure is a hot red to magenta with soft bloom. Thin red rim light on her jaw and neck ties the two together, and grain plus a vignette keep the whole piece moody and filmic.",
+    },
+  },
+  {
     slug: "motion-that-sells",
     title: "Motion That Sells",
     subtitle: "Your brand deserves more than static.",
