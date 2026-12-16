@@ -253,6 +253,55 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "red-light-portrait",
+    title: "Red Light",
+    subtitle: "One line of light across the eyes.",
+    context: "Personal photo manipulation study",
+    date: "2026-12-15",
+    categories: ["Photo Manipulation", "Poster & Print Design"],
+    kind: "design",
+    format: "4:5",
+    duration: 0,
+    summary:
+      "A low-key editorial portrait built in Photoshop from a bright studio photograph. The grey backdrop is taken down to near black and a single strip of red light is cast across the wall and over her eyes, so the whole image is lit by one line.",
+    role: ["Art direction", "Photo manipulation", "Retouching", "Colour grading"],
+    tools: ["Photoshop"],
+    credits: [
+      "Original photograph: Raamin ka on Unsplash",
+      "Canvas: 3000 × 3750 px, 21 layers",
+    ],
+    media: design(
+      "red-light-portrait",
+      {
+        width: 2000,
+        height: 2500,
+        alt: "Red Light portrait: a woman with dark hair in an off-shoulder white ruffled top, looking over her shoulder against a dark wall, with a horizontal strip of red light crossing the wall and her eyes",
+      },
+      "Red Light: a dark portrait of a woman with a strip of red light across her eyes",
+      [
+        "Photo to final edit: the original bright studio photograph beside the finished low-key red light portrait",
+        "Detail: her face, with the red strip falling across both eyes and the bridge of the nose",
+        "Detail: the red strip running along the wall and into her hair and eye",
+        "Detail: the white ruffled sleeve, kept clean and grey in the shadow below the light",
+      ],
+      "jpg",
+    ),
+    story: {
+      overview:
+        "Red Light is a personal Photoshop study: one bright studio portrait turned into a dark, cinematic frame lit by a single line of red light.",
+      challenge:
+        "The original is evenly lit on a light grey backdrop, with a bright white top. To make it feel like a night scene the whole frame had to drop several stops, while the face stayed readable and the white fabric did not turn muddy.",
+      concept:
+        "One light, one line. A thin red strip crosses the wall at eye level and lands across her eyes like a laser or a light leak, so the eyes become the brightest, most saturated thing in the frame and everything else falls back into shadow.",
+      edit:
+        "The subject is cut from the backdrop and placed back over it, so the wall can be lit separately. The red strip runs edge to edge across the wall, with a soft glow above and below and a multiply falloff that darkens the wall away from the light. On her face the same strip is painted to follow the brow, eyes and nose, with a screen bloom so it reads as light hitting skin rather than a flat band.",
+      motion:
+        "The file is built as 21 named layers in numbered groups: the original photo, the wall light strip with its falloff and glow, the subject base with skin retouching and hair detail, low-key curves, muted skin and dodge and burn for the base lighting, the facial red light and its bloom, then the colour grade, a lower-frame falloff, a vignette, fine film grain and final sharpening. Keeping every light and grade step on its own layer meant each version, from v2 to v7, could be balanced without repainting.",
+      color:
+        "Exposure is pulled down outside the light and the colour is desaturated there, so the frame is almost monochrome apart from the red. Colour balance and a selective colour layer on the red highlights keep the light clean and hot, and a multiply vignette and fine grain finish it as a moody, filmic print.",
+    },
+  },
+  {
     slug: "the-future-is-in-motion",
     title: "The Future Is in Motion",
     subtitle: "Make ideas impossible to ignore.",
