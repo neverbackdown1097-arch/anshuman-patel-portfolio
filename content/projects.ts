@@ -253,6 +253,56 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "bite-theory-unleash-the-crunch",
+    title: "Bite Theory: Unleash the Crunch",
+    subtitle: "A burger poster that shouts.",
+    context: "Self-initiated food advertising poster",
+    date: "2026-12-17",
+    categories: ["Poster & Print Design", "Photo Manipulation"],
+    kind: "design",
+    format: "4:5",
+    duration: 0,
+    summary:
+      "A bold 4:5 campaign poster for Bite Theory, a burger brand, built in Photoshop from two stock food photographs. A cut-out double smash burger sits on a red sunburst under a huge UNLEASH THE CRUNCH headline, with tucked-in fries, a lime SIGNATURE DOUBLE SMASH badge and a clean row of brand details.",
+    role: ["Art direction", "Poster design", "Typography", "Photo manipulation", "Food retouching"],
+    tools: ["Photoshop"],
+    credits: [
+      "Burger and fries photographs: Unsplash",
+      "Type: Anton, Satoshi, Inter and Ink Free",
+      "Canvas: 4000 × 5000 px at 300 ppi, 7 layer groups",
+    ],
+    media: design(
+      "bite-theory-unleash-the-crunch",
+      {
+        width: 2000,
+        height: 2500,
+        alt: "Bite Theory poster: a tall burger with lettuce, tomato, red onion and cheese on a red sunburst background with fries tucked behind it, under the headline UNLEASH THE CRUNCH in cream and lime, with a lime SIGNATURE DOUBLE SMASH badge and the tagline BIG FLAVOUR. ZERO COMPROMISE.",
+      },
+      "Bite Theory: Unleash the Crunch, a red burger poster with a cream and lime headline",
+      [
+        "Photos to poster: the original burger and fries photographs beside the finished red Bite Theory poster",
+        "Detail: the burger with the lime SIGNATURE DOUBLE SMASH badge overlapping its edge",
+        "Detail: the hand-lettered 'the' in a drawn loop, beside the lime CRUNCH headline above the burger",
+        "Detail: the fries tucked behind the burger, the tagline and the row of brand details",
+      ],
+      "jpg",
+    ),
+    story: {
+      overview:
+        "Unleash the Crunch is a self-initiated campaign poster for Bite Theory: one hero burger, one loud headline and a red that you can see from across the street.",
+      challenge:
+        "The two source photos had nothing in common. The burger was shot on black with a reflection under it, and the fries sat on a dark plate on a wooden table. Both had to be cut out and lit so they looked like one product shot on a bright red set.",
+      concept:
+        "Fast-food poster energy, done cleanly. A big stacked headline, a retro sunburst and halftone texture for movement, and a lime accent that fights the red for attention, so the eye goes from the headline to the burger to the badge.",
+      edit:
+        "UNLEASH sits in cream across the top and CRUNCH in lime below it, both with a charcoal drop for dimension, and a hand-lettered 'the' in a drawn loop breaks up the block letters. The burger overlaps the bottom of CRUNCH so the headline sits behind the food, with the fries tucked in on either side and a contact shadow underneath. A starburst badge, small sparkles, the tagline with a hand-drawn swoosh and a row of three details finish the layout, and a thin vertical line of micro type runs up the left edge.",
+      motion:
+        "The PSD is organised into seven named groups: 01 Background (red base, centre lift, sunburst rays, halftone corners, edge burn), 02 Graphics (spotlight disc and a backlight glow behind the burger), 03 Headline, 04 Hero (burger and fries as Smart Objects with their own adjustments), 05 Foreground badge and accents, 06 Type, and 07 Finish. Every adjustment is a separate named layer, so the poster can be reworked for another product without starting again.",
+      color:
+        "The palette is brand red #C8102E with lime, cream, charcoal and gold accents. The burger went through Camera Raw, selective colour for the cheddar, tomato and lettuce, a food-contrast curve, an underside shadow and a screen key light on the bun. The fries got a golden gradient map and a crisping curve. A global punch curve, a warm gradient map in Soft Light and paper grain tie everything together.",
+    },
+  },
+  {
     slug: "red-light-portrait",
     title: "Red Light",
     subtitle: "One line of light across the eyes.",
