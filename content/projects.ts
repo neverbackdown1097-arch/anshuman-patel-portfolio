@@ -253,6 +253,48 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "the-mind-you-never-see",
+    title: "The Mind You Never See",
+    subtitle: "Understanding the power of the subconscious mind.",
+    context: "Self-initiated motion design film",
+    date: "2026-12-18",
+    categories: ["Motion Graphics Design", "Video Essays", "Cinematic Storytelling"],
+    format: "16:9",
+    duration: 75,
+    summary:
+      "A 75-second documentary-style motion film about the patterns that shape us before we notice them. One particle becomes a head, a brain lights up as a network, a scent turns into a remembered forest and repeated shapes harden into habit, until a single pause opens a new path. Built in After Effects in midnight blue and gold, with narration, a documentary score and careful, non-clinical wording.",
+    role: ["Concept and script", "Art direction", "Motion design", "Kinetic typography", "Compositing", "Sound design and mix"],
+    tools: ["After Effects", "ExtendScript", "Node.js"],
+    credits: [
+      "Narration: synthetic voice (Microsoft Edge neural voice, Brian Multilingual)",
+      "Music: \"Ambient Documentary Score\" by ViraMiller on Pixabay",
+      "Footage: smoke by Engin_Akyurt, foggy trees by Joe_hackney, ink in water by Borhan335, all on Pixabay",
+      "Sound effects: Pixabay (Universfield, DRAGON-STUDIO, floraphonic and others)",
+      "Type: Cormorant Garamond and Inter",
+      "1920 × 1080, 30 fps, mixed to -14 LUFS",
+    ],
+    media: media("the-mind-you-never-see", "THE MIND YOU NEVER SEE in light serif type beside a head made of thousands of gold and white particles on midnight blue", [
+      "The invisible system: a brain drawn as a glowing network, with the words Information, Patterns, Memories and Behavior listed beside it",
+      "Scent to memory: smoke rising from a line-drawn perfume bottle into panels of a foggy forest that lock together into one window",
+      "MEMORY. ASSOCIATION. EMOTION. in serif type over layered frames as the forest dissolves into gold particles",
+      "The final thought: many lines converge on one point labelled PAUSE, where a gold line breaks away as a different response",
+    ]),
+    story: {
+      overview:
+        "The Mind You Never See is a self-initiated motion design film about the subconscious. It asks one question, what if your decisions start before you are aware of them, and answers it in five short parts without lecturing.",
+      challenge:
+        "Make an abstract, slightly scientific idea feel cinematic, without making claims the science does not support. No percentages, no glowing 'subconscious region' in the brain and no promise of total control. The visuals had to carry the emotion while the words stayed careful: can, may, much of this.",
+      concept:
+        "Five parts, each with one visual metaphor. The Hook: a single point of light becomes a head made of particles. The Invisible System: a brain as a network of light, clearly labelled as an artistic illustration, not an anatomical map. The Power of Association: a scent becomes a remembered place and a sound becomes an emotion. The Hidden Patterns: random marks repeat until they become a ring, so what you repeat, you reinforce. The Final Thought: many paths meet at a pause, and one breaks away. It ends on Understand your mind. Question your patterns. Choose consciously.",
+      edit:
+        "The five parts are cut on the chord changes of the score, which come every 5.33 seconds, so every new idea arrives with the music. The narration is timed line by line against the picture, and the music is sidechain-ducked under the voice so it stays full between lines and gives way under each line. Sound effects are sparse, used only where something forms, locks or breaks.",
+      motion:
+        "Built in After Effects at 16 bits per channel to keep the dark gradients clean, with real motion blur on every moving layer. The brain network, head and pathways are vector drawings animated with trim paths and a moving light. Smoke, fog and ink footage is composited into the scent and memory scenes. Type uses per-character expo-out reveals, masked lines and animated tracking. The project is generated scene by scene with ExtendScript, and a full step-by-step build guide documents every scene and curve.",
+      color:
+        "A two-colour world: midnight blue #10131C, lifted to #1D2433 in the lit centre and falling to #080A10 at the edges, with gold #D7B77A for what matters and slate blue for structure. Ivory type keeps the narration readable. Gold is held back until a moment needs it, so the last line, Choose consciously, is the warmest thing in the film.",
+    },
+  },
+  {
     slug: "form-feel-function",
     title: "Form / Feel / Function",
     subtitle: "Design is not decoration.",
