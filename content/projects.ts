@@ -253,6 +253,48 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "the-illusion-of-time",
+    title: "The Illusion of Time",
+    subtitle: "Why time never feels the same.",
+    context: "Self-initiated motion design film",
+    date: "2026-12-19",
+    categories: ["Motion Graphics Design", "Kinetic Typography", "Video Essays"],
+    format: "16:9",
+    duration: 72,
+    summary:
+      "A 72-second motion design film about why five minutes can feel endless and five hours can vanish. A single clock ticks once a second through the whole film while the world around it stretches, rushes, bends into memories and settles into one light. Built in After Effects entirely from shapes and type, with narration, burned-in subtitles and an original score.",
+    role: ["Concept and script", "Art direction", "Motion design", "Kinetic typography", "Subtitles", "Music and sound design"],
+    tools: ["After Effects", "ExtendScript", "Node.js"],
+    credits: [
+      "Narration: synthetic voice (Microsoft Edge neural voice)",
+      "Music and sound effects: original score generated from code, no samples or loops",
+      "Type: Space Grotesk, Inter and Cormorant Garamond",
+      "1920 × 1080, 30 fps, subtitled, mixed to -14 LUFS",
+    ],
+    media: media("the-illusion-of-time", "THE ILLUSION OF TIME in bold white type over echoing indigo outlines of the same words on deep navy", [
+      "TIME FEELS DIFFERENT. in heavy black type, the word DIFFERENT set on a band of electric indigo",
+      "WE REMEMBER MOMENTS, NOT JUST MINUTES. with small illustrated memories showing through the letters of MOMENTS",
+      "A line-drawn head where four signals meet: attention, emotion, novelty and memory, each drawn as its own pattern",
+      "THE CLOCK MEASURES. beside a clock face with indigo gears turning behind its hands",
+    ]),
+    story: {
+      overview:
+        "The Illusion of Time is a self-initiated motion design film about how we experience time. It starts with a question everyone recognises, why waiting drags and absorption flies, and ends on a quieter one: not how much time we have, but how deeply we live it.",
+      challenge:
+        "Show that time feels different without claiming that time itself changes. The science is careful here: attention, emotion, novelty and memory shape how we experience and remember duration, while the clock stays the same. The film had to make that difference visible and keep the wording honest.",
+      concept:
+        "One clock ticks exactly once per second through the whole film, always on the same half-second mark. It ticks through the wait and it ticks in the corner while the colour world rushes past. The clock never changes; only the picture around it does. One line carries the story too: it starts as a clock hand, becomes a timeline, then a person's profile, then a single light, and ends as a clock hand again.",
+      edit:
+        "Five scenes: The Question, Two Worlds, Memory, Mind and the final thought. The narration sets the timing, and the subtitles are timed to the actual recording, word by word, with key words picked out in indigo. Waiting is slow and bright with almost nothing on screen. Absorption is fast, saturated and cut on a 109 bpm pulse, until it slams into TIME FEELS DIFFERENT.",
+      motion:
+        "Everything is built from shape layers and type in After Effects, with no footage. The title tears apart in a glitch and resolves with echoing outlines. A timeline bends, breaks and grows small illustrated memories that show through the letters of MOMENTS. Four processes meet inside a line-drawn head, then the clock and the mind face each other before the clocks fade and one light remains. The project is generated scene by scene with ExtendScript, with a step-by-step build guide for every layer.",
+      sound:
+        "The score was made for the film in code, with no samples. The one-second tick is the only constant, close and dry, and everything else bends around it. Waiting gets a loud tick and room tone. Absorption gets a pulse with plucks and whooshes. Each memory is a piano note with its reversed copy in front of it, so you hear it returning before it arrives. In the mind scene, attention, emotion, novelty and memory each have their own sound: a steady note, a heartbeat, irregular notes and fading echoes.",
+      color:
+        "Deep Space #080B12 for the background, Electric Indigo #7C83FD for feeling and mind, Silver #B8C5D6 for measurement and Ice White #E6E8ED for type and light. Indigo marks whatever the mind adds, and silver marks what the clock measures. Built at 16 bits per channel so the dark blue gradients stay clean.",
+    },
+  },
+  {
     slug: "the-moment-everything-changed",
     title: "The Moment Everything Changed",
     subtitle: "The wisdom of the Bhagavad Gita.",
