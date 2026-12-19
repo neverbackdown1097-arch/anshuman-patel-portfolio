@@ -253,6 +253,49 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "the-moment-everything-changed",
+    title: "The Moment Everything Changed",
+    subtitle: "The wisdom of the Bhagavad Gita.",
+    context: "Self-initiated motion design film",
+    date: "2026-12-19",
+    categories: ["Motion Graphics Design", "Cinematic Storytelling", "Kinetic Typography", "Video Essays"],
+    format: "16:9",
+    duration: 72,
+    summary:
+      "A 72-second animated film about the moment Arjuna lowers his bow at Kurukshetra and what Krishna tells him next. Gold-line silhouettes in the style of Indian shadow puppets, a battlefield that shatters as doubt sets in, verse 2.47 written in ink, and four words (Duty, Action, Discipline, Wisdom) before the war turns inward and settles into a mandala. Built in After Effects with narration, burned-in captions and an original score.",
+    role: ["Concept and script", "Art direction", "Character design", "Motion design", "Kinetic typography", "Music and sound design"],
+    tools: ["After Effects", "ExtendScript", "Node.js"],
+    credits: [
+      "Narration: synthetic voice (Microsoft Edge neural voice)",
+      "Music and sound effects: original score generated from code, no samples or loops",
+      "Verses shown: Bhagavad Gita 1.30 and 2.47. An artistic interpretation.",
+      "Type: Cinzel Decorative, Cormorant Garamond and Inter; Devanagari in Nirmala UI",
+      "1920 × 1080, 30 fps, captioned for social, mixed to -14 LUFS",
+    ],
+    media: media("the-moment-everything-changed", "KURUKSHETRA. in gold serif type beneath Arjuna drawing his bow, two armies silhouetted against a red sunrise", [
+      "Arjuna in close profile, a black silhouette with a gold crown and earring, the armies small on the red horizon behind him",
+      "Krishna and Arjuna in the chariot, pulled by white horses through rays of gold light and an unfolding mandala",
+      "Bhagavad Gita 2.47 in Sanskrit on parchment, with the meaning beneath: Your right is to the action alone, never to its fruits",
+      "LET GO OF THE OUTCOME. in light serif type as a lit Arjuna stands with his bow lowered on a dark ground",
+    ]),
+    story: {
+      overview:
+        "The Moment Everything Changed is a self-initiated motion design film about one of the oldest stories of doubt. A warrior faces people he loves across a battlefield and cannot lift his bow. The film tells that moment in five short scenes and lands on the Gita's central idea: focus on your actions, not on controlling every outcome.",
+      challenge:
+        "Tell a sacred story with respect in 72 seconds, without turning it into a sermon or a cartoon. Krishna had to stay dignified and simple, the Sanskrit had to be correct, and anything written for the film had to be clearly separated from scripture.",
+      concept:
+        "Five scenes, each with its own mood. Battlefield: a single line becomes sacred geometry, then a sunrise behind two armies at Kurukshetra. Conflict: three faces, teacher, relative and loved one, then the bow lowers and the battlefield breaks apart around him. Wisdom: light opens between the armies and Krishna arrives in the chariot. Message: verse 2.47 is written in ink, followed by Duty, Action, Discipline and Wisdom. Realization: the war moves inside Arjuna and settles into a mandala, ending on Find your clarity.",
+      edit:
+        "The cut follows the narration line by line, and each scene changes mood with it: heavy and still, tight then breaking, opening and warm, clear and rhythmic, then calm. Captions are burned in for silent social viewing and placed clear of the on-screen type. Every sound effect lands on a specific moment: war drums under the opening line, distant conches as the armies face each other, a deep hit and glass as the world breaks, and near silence when the arrow falls.",
+      motion:
+        "The figures are built like Indian leather shadow puppets: flat profiles, a large eye and limbs that turn on single joints, so After Effects can do all the acting. Arjuna, Krishna, the chariot, horses and armies are vector artwork with a rim light on every figure. The battlefield shatters into 3D shards that spread out from Arjuna, verse 1.30 drifts behind him in layered Devanagari, and the mandala draws itself ring by ring with trim paths. The whole project is generated scene by scene with ExtendScript, with a step-by-step build guide covering every layer and keyframe.",
+      sound:
+        "The score was written for the film in code: a tanpura drone, flute, nagada and tabla drums, conches and temple bells, all synthesised from scratch. The first two scenes use the tense colours of Raag Bhairav. When Krishna arrives it opens into the calm of Raag Yaman, with D as the tonic throughout. The music is sidechain-ducked under the narration and mastered to -14 LUFS.",
+      color:
+        "Earth #211510 and deep crimson #8D302B for war and emotion, antique gold #C18A43 for line work and light, parchment #D9C8A5 for the page in the message scene. Built at 16 bits per channel so the dark red gradients stay clean. Each idea also has its own typeface: Inter for duty, Cormorant Garamond for emotion and Cinzel Decorative for wisdom.",
+    },
+  },
+  {
     slug: "the-mind-you-never-see",
     title: "The Mind You Never See",
     subtitle: "Understanding the power of the subconscious mind.",
