@@ -253,6 +253,49 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "the-reality-in-your-head",
+    title: "The Reality in Your Head",
+    subtitle: "You see the world as your brain interprets it.",
+    context: "Self-initiated motion design film",
+    date: "2026-12-21",
+    categories: ["Motion Graphics Design", "Video Essays", "Cinematic Storytelling"],
+    format: "16:9",
+    duration: 120,
+    summary:
+      "A two-minute neuroscience film about why seeing is not the same as copying. A city reflected in an eye breaks like glass, a jacket on a chair becomes a person in the dark, and two equal lines refuse to look equal. Drawn and animated entirely in After Effects, with no footage or photographs, plus narration, colour-coded subtitles and an original score.",
+    role: ["Concept and script", "Research", "Art direction", "Illustration", "Motion design", "Subtitles", "Music and sound design"],
+    tools: ["After Effects", "ExtendScript", "Node.js"],
+    credits: [
+      "Narration: synthetic voice (Microsoft neural voice)",
+      "Music and sound effects: original score generated from code, no samples or loops",
+      "Research: a reference list of 16 papers on perception, with the open debates noted",
+      "Type: Clash Display and Inter",
+      "1920 × 1080, 30 fps, subtitled, mixed to -14 LUFS",
+    ],
+    media: media("the-reality-in-your-head", "A close-up of an eye with a man on a terrace and a night city reflected in the iris, above the title THE REALITY IN YOUR HEAD", [
+      "What your brain guessed, what was there: one bedroom split in two, a dark figure outlined in amber on the left and a jacket on a chair on the right",
+      "PREDICTIVE PROCESSING. Blue signals from the eye and violet signals from memory meet inside a line-drawn head",
+      "SAME LENGTH. The Müller-Lyer illusion with dashed amber guides showing that both lines are equal",
+      "A man facing a night city overlaid with four layers: sensory information, context, attention and prior knowledge",
+    ]),
+    story: {
+      overview:
+        "The Reality in Your Head is a self-initiated film about perception. It opens on a simple question, is what you see what is really there, and spends two minutes letting the viewer find the answer with their own eyes and ears.",
+      challenge:
+        "Explain how the brain builds experience without slipping into the easy headline that everything is an illusion. The film says plainly that the outside world is real and that only our experience of it is an interpretation. Where the science is unsettled, the screen says so: predictive processing is labelled an influential theory, still being tested.",
+      concept:
+        "Show it, then explain it. The viewer mistakes a jacket for a person, reads the same sign as a B and as 13, misjudges two equal lines, and hears a sound change with the shape of a mouth. Each demonstration comes before its explanation. The film also ends where it began: the city that shattered on the surface of the eye returns as a whole world held inside it.",
+      edit:
+        "Six scenes, timed to the narration: the eye, the false alarm, the prediction machine, the illusion, the senses and the revelation. The pace drops whenever the viewer has to do something. The camera freezes for almost four seconds after the lamp comes on, and there are no subtitles while the mouth demonstration plays, because reading would pull the eyes away from the lips.",
+      motion:
+        "Everything is drawn in After Effects with shapes, solids and effects. The iris is vertical noise bent into a circle with Polar Coordinates, and the reflection breaks into 44 separate 3D pieces. The bedroom is one drawing lit two ways, so nothing moves or is swapped when the lamp goes on. The two lines are exactly 1000 pixels each, and the fins at their ends are driven by expressions so they can flip without touching the length. In the last scene the camera pulls back from a full-frame city to reveal it was lying on the eye all along, with the join hidden between two frames.",
+      sound:
+        "The score was generated in code for the film and is built on a two-note question, D and E flat, that stays unanswered until the final title, where it resolves for the first time. The bedroom has a creaking door and a quickening heartbeat, cut off by the click of a switch. Before the two lines are revealed as equal, the music stops completely for about a second, which is when the viewer decides.",
+      color:
+        "Colour carries the argument. Electric blue #3678FF is what comes in through the senses, neural violet #9275FF is what the brain adds, and amber #E6A85C marks doubt and discovery, all on near-black #08090E. The subtitles follow the same rule, so key words turn blue or violet as they are spoken. Built at 16 bits per channel, with fine grain to keep the dark gradients smooth.",
+    },
+  },
+  {
     slug: "the-illusion-of-time",
     title: "The Illusion of Time",
     subtitle: "Why time never feels the same.",
