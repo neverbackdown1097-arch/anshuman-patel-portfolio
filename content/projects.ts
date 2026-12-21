@@ -253,6 +253,49 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "the-memory-trap",
+    title: "The Memory Trap",
+    subtitle: "Your brain doesn't replay the past. It reconstructs it.",
+    context: "Self-initiated motion design film",
+    date: "2026-12-21",
+    categories: ["Motion Graphics Design", "Video Essays", "Cinematic Storytelling"],
+    format: "16:9",
+    duration: 90,
+    summary:
+      "A 90-second neuroscience film about why a vivid memory can still be wrong. A childhood birthday shatters, gets rebuilt from pieces and quietly gains a guest who was never there. Drawn and animated entirely in After Effects, with narration, colour-coded subtitles and an original score whose melody changes a little each time it is remembered.",
+    role: ["Concept and script", "Research", "Art direction", "Illustration", "Motion design", "Subtitles", "Music and sound design"],
+    tools: ["After Effects", "ExtendScript", "Node.js"],
+    credits: [
+      "Narration: synthetic voice (Microsoft neural voice)",
+      "Music and sound effects: original score generated from code, no samples or loops",
+      "Research: a reference list of 12 papers on memory, with the open debates noted",
+      "Type: Satoshi and Inter",
+      "1920 × 1080, 30 fps, subtitled, mixed to -14 LUFS",
+    ],
+    media: media("the-memory-trap", "A violet birthday scene cracked into glass-like pieces, some of them tinted cyan, above the title THE MEMORY TRAP", [
+      "THE BRAIN REBUILDS THE PAST. A family around a birthday cake in violet, with an extra guest in a hat glowing cyan",
+      "The misinformation effect in three panels: the original crossing, a later question about a traffic light, and a memory that now contains one",
+      "CONFIDENCE ≠ ACCURACY. A faceless figure between two gauges, one violet and one cyan",
+      "The birthday picture rebuilt from tiles, marked as stored, missing and filled in later",
+    ]),
+    story: {
+      overview:
+        "The Memory Trap is a self-initiated film about how remembering works. It takes one warm, ordinary memory, a childhood birthday, and shows how photographs, stories and conversations can find their way into it.",
+      challenge:
+        "Say that memory can be wrong without saying that it cannot be trusted. Memories are often accurate, so the narration keeps to can, may and sometimes, and the confidence scene shows being sure and right as well as being sure and wrong. The traffic-light example is labelled on screen as a simplified illustration, not a specific study.",
+      concept:
+        "Two colours tell the whole story. Violet is the original memory and cyan is anything that arrived later. When a cyan detail slowly turns violet, the viewer has watched it become part of the memory without being told. The film also plays the trick on its audience: the birthday picture at the start is not the one that comes back. The window moves, the parents swap places and three candles become five, and the film never points it out.",
+      edit:
+        "Six scenes, timed to the narration: trust, the broken recording, the invisible editor, the misinformation effect, confidence and accuracy, and the revelation. A video player that seems to replay the birthday is cut dead halfway through, then the player grows until its picture becomes the next scene. Near the end the film goes almost silent for a second, so the last sentence is properly heard.",
+      motion:
+        "Everything is drawn in After Effects. The memory breaks into 40 masked 3D fragments, five of which already hold a changed version of the picture. The player's image is scattered and rebuilt with Card Dance across a grid of about 3,000 tiles. The street crossing is isometric without any 3D, using flat shapes and a rotated, squashed grid. The two gauges run on sliders that also control the light on each side of the figure, so confidence and accuracy literally light the person.",
+      sound:
+        "The score was generated in code and makes the same argument as the picture. Its melody has four notes, and each time it returns another one may have changed, until only the first is left from the original. In the gauge scene, confidence and accuracy each have their own tone, one on the left and one on the right, which cross as the gauges do.",
+      color:
+        "Neural violet #8875FF for the original memory, electric cyan #48D9E8 for later information, soft white #F1F3F8 for type and candlelight, on deep midnight #080B14. The subtitles use the same code, so photographs, stories and learned later appear in cyan. Built at 16 bits per channel with fine grain, so the dark gradients stay smooth.",
+    },
+  },
+  {
     slug: "the-reality-in-your-head",
     title: "The Reality in Your Head",
     subtitle: "You see the world as your brain interprets it.",
