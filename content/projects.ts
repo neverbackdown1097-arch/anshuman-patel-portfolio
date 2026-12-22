@@ -253,6 +253,52 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "the-art-of-being-here",
+    title: "The Art of Being Here",
+    subtitle: "Don't wait to experience your life.",
+    context: "Self-initiated motion design film",
+    date: "2026-12-22",
+    categories: ["Cinematic Storytelling", "Motion Graphics Design", "Kinetic Typography"],
+    format: "16:9",
+    duration: 73,
+    summary:
+      "A 73-second reflective film about how much of life we spend waiting for it to begin. Stock footage, editorial type and fine gold line drawings are woven into one warm, quiet piece: a woman at a window, a city in a hurry, the word NOW with a forest inside its O, and a sun that a drawn circle turns into a real one. Edited, designed and graded in After Effects, with narration, subtitles and an original piano and string score.",
+    role: ["Concept and script", "Editing", "Art direction", "Motion design", "Kinetic typography", "Colour grading", "Music and sound design"],
+    tools: ["After Effects", "ExtendScript", "Node.js"],
+    credits: [
+      "Footage: Mixkit (13 clips, Mixkit Stock Video Free License)",
+      "Piano: Salamander Grand Piano by Alexander Holm, CC BY 3.0, edited",
+      "Strings: VSCO 2 Community Edition (CC0)",
+      "Music: original score written for this film",
+      "Sound effects: Mixkit, plus whooshes, swells and clock ticks made for the film",
+      "Narration: AI voice made with Chatterbox TTS, not a copy of any real person",
+      "Type: Cormorant Garamond and Inter",
+      "1920 × 1080, 24 fps, subtitled, mixed to -14 LUFS. Also delivered as a 9:16 cut",
+    ],
+    media: media("the-art-of-being-here", "A woman in silhouette with her arms open against an orange sunset over a city, beside the words A PRESENT LIFE in serif capitals", [
+      "WAITING. A woman in silhouette opening a window, the letters of the word drifting apart as if time were stretching",
+      "NOW in ivory serif capitals, its O a ring of gold light with a misty forest inside it",
+      "Connect: two circles of footage that have just divided like a cell, a coffee-shop table on the left and a woman laughing on the right",
+      "NOT A PERFECT LIFE. set inside a single gold ring on deep navy",
+    ]),
+    story: {
+      overview:
+        "The Art of Being Here is a self-initiated film about presence. It starts with everything we wait for, the right moment, the right people, the right version of ourselves, and ends on a simple line: it's happening right now.",
+      challenge:
+        "Make a quiet, reflective film from stock footage without it feeling like a stock montage. Thirteen clips from different places, cameras and light had to look like one world, and the graphics had to feel like part of that world rather than titles laid on top.",
+      concept:
+        "Every idea is drawn before it is filmed. A clock hand stops just short of the mark, two circles nearly meet, and outlines of one person never quite line up. Then the drawings open into footage: the O of NOW becomes a window onto a forest, a circle divides like a cell into a conversation, and a drawn sun opens into the real one. One thin line runs through the whole film and becomes the horizon a woman walks along.",
+      edit:
+        "Four movements, timed to the narration. The waiting is slow and drawn. The search races through a city, words like SUCCESS, MONEY, APPROVAL and TOMORROW blur past, then everything stops dead on NOW. The small moments, Notice, Connect, Breathe and Live, each get their own frame before they are joined by one line. The ending holds on the sun and the title long enough to breathe.",
+      motion:
+        "Rings, rays and construction lines are drawn on with Trim Paths, and footage lives inside them as circular windows. Words enter letter by letter out of a soft blur, and WAITING slowly pulls apart. The lake is moved by a displacement map so its ripples match the drawn rings of breath. The perfect circle is first drawn as one clean path, then softened by hand-placed keyframes before it is carried onto the real sun. The project is generated scene by scene with ExtendScript.",
+      sound:
+        "An original score for piano and strings, built from the Salamander Grand Piano and VSCO 2 samples, with morning birds, wind, waves and a city street under it. The clock ticks and the whooshes were made for the film. The narration is a close, warm voice with gentle compression, and the music ducks under each line.",
+      color:
+        "One grade for every shot: exposure, saturation and a three-tone toner in the film's palette, so footage from thirteen sources sits together. Deep navy #090F18 for the drawn world, ivory #F2EBDD for type, gold #D9B77A for light and lines, and a soft sage #A5B49B for quiet words.",
+    },
+  },
+  {
     slug: "the-memory-trap",
     title: "The Memory Trap",
     subtitle: "Your brain doesn't replay the past. It reconstructs it.",
