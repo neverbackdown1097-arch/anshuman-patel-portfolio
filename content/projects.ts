@@ -253,6 +253,49 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "the-stroop-effect",
+    title: "The Stroop Effect",
+    subtitle: "Your brain just failed a simple test.",
+    context: "Self-initiated motion design film",
+    date: "2026-12-22",
+    categories: ["Motion Graphics Design", "Kinetic Typography", "Social Media Videos"],
+    format: "16:9",
+    duration: 45,
+    summary:
+      "A 45-second interactive explainer that makes the viewer take the Stroop test before explaining it. Four colour words flash in the wrong ink, then a brain, two pathways and a speed gauge show why reading gets in the way of naming a colour. Built entirely in After Effects, with burned-in captions, narration and an original score, and cut for both 16:9 and 9:16.",
+    role: ["Concept and script", "Art direction", "Typography", "Motion design", "Captions", "Music and sound design"],
+    tools: ["After Effects", "ExtendScript", "Node.js"],
+    credits: [
+      "Narration: synthetic voice (Microsoft neural voice)",
+      "Music and sound effects: original score generated from code, no samples or loops",
+      "Science: Stroop (1935), MacLeod (1991). The brain, pathways and gauge are illustrations, not measurements",
+      "Type: Anton and Satoshi",
+      "1920 × 1080, 30 fps, captioned, mixed to -14 LUFS. Also delivered as a 9:16 reel",
+    ],
+    media: media("the-stroop-effect", "Cover: YOUR BRAIN JUST FAILED A SIMPLE TEST. in white and yellow condensed type with a red and cyan offset, on a dotted violet background", [
+      "The quiz: NAME THE COLOUR. NOT THE WORD. above the word GREEN printed in red ink",
+      "READING VS COLOUR: a maze-like brain split between a cyan reading side full of letters and a red colour side full of dots",
+      "The conflict: the word RED beside a blue circle, with a yellow not-equal sign between them",
+      "The answers revealed one by one: RED, BLUE, GREEN and YELLOW beside the inks they were shown in, with the score at 3 of 4",
+    ]),
+    story: {
+      overview:
+        "The Stroop Effect is a self-initiated short about one of the oldest experiments in psychology. Instead of describing the test, it runs it on the viewer first and explains it afterwards.",
+      challenge:
+        "Make a psychology finding feel like a game in under a minute, and work as both a landscape film and a vertical reel. The science also had to stay honest: the narration says reading can interfere and can slow a response, not that it always does, and the brain diagram is presented as an illustration, not a scan.",
+      concept:
+        "You are the experiment. The film opens with a challenge, CAN YOU BEAT YOUR BRAIN?, then flashes RED, BLUE, GREEN and YELLOW, each in the wrong colour, and asks you to say the ink. Only after you have felt the hesitation does it name what happened, and it ends by revealing the answers and asking you to comment your score.",
+      edit:
+        "Five beats over 45 seconds: the hook, the four-card quiz, the explanation, the reveal and the call to action. The quiz cards are held just long enough to read, with progress dots below them, so the pace is the test. Captions follow the narration phrase by phrase and highlight the key word in the colour it talks about.",
+      motion:
+        "Everything is drawn and animated in After Effects, built from a script with no templates or plug-ins. The eye's iris is split into the four quiz colours, the brain is a single maze-like line with letters streaming in on the reading side and coloured dots on the colour side, and the two sides clash in a glitching VS. A WORD versus COLOUR split screen, a not-equal sign and a slow-to-fast response gauge carry the explanation, and every quiz ink was checked in the finished video.",
+      sound:
+        "The original score is synthesised from scratch at 120 bpm in E minor. It has two pulses, one for reading on the beat and one for colour off the beat, that only lock together at the end, with neural blips, whooshes and glitches tied to the picture.",
+      color:
+        "Four pure inks do all the work: blue #1F6BFF, yellow #FFDD00, red #FF1F33 and green #12D155. They sit on deep violet and near-black, so nothing else competes with them. The hook and outro type uses a red and cyan offset for a slightly broken, glitchy feel.",
+    },
+  },
+  {
     slug: "to-be-with-you",
     title: "To Be With You",
     subtitle: "Eleven letters, inflated in light.",
