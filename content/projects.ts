@@ -253,6 +253,55 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "to-be-with-you",
+    title: "To Be With You",
+    subtitle: "Eleven letters, inflated in light.",
+    context: "Self-initiated typographic artwork",
+    date: "2026-12-22",
+    categories: ["Poster & Print Design"],
+    kind: "design",
+    format: "4:3",
+    duration: 0,
+    summary:
+      "A 3D-look typographic artwork built in Photoshop: TO BE / WITH YOU in soft, glossy, inflated letters that lean into each other on pure black, each one lit with its own studio light passes and coloured by an editable gradient map.",
+    role: ["Art direction", "Lettering", "Lighting & shading", "Colour", "Photoshop scripting"],
+    tools: ["Photoshop", "ExtendScript", "Node.js"],
+    credits: [
+      "Canvas: 4000 × 3000 px, 11 letters, 8 layers each",
+      "Every letter drawn as a path. No stock imagery or 3D software",
+    ],
+    media: design(
+      "to-be-with-you",
+      {
+        width: 2400,
+        height: 1800,
+        alt: "To Be With You: the words TO BE on the top line and WITH YOU below in glossy, inflated balloon-like letters in pink, orange, yellow, teal, blue and purple gradients, overlapping each other on a black background",
+      },
+      "To Be With You: glossy inflated letters in bright gradients on black",
+      [
+        "Process board: the O from TO shown through its six light passes, gradient flow, form shading, soft key light, colour bounce, contact shadows and highlights, then the finished gradient-mapped letter",
+        "Detail: the B and E of BE, an orange-to-red B tucked over a yellow stem beside a teal-to-blue E",
+        "Detail: the W, I and T of WITH, purple, pink, teal and orange tubes leaning into each other",
+        "Detail: the YOU, a teal Y, a purple-pink O and a yellow-to-orange U",
+      ],
+      "jpg",
+    ),
+    story: {
+      overview:
+        "To Be With You is a self-initiated typographic piece: one short phrase set as soft, glossy, inflated letters that crowd together and overlap, like balloons pressed into a frame.",
+      challenge:
+        "The look is usually made in 3D software. Here it had to be built as a layered Photoshop file instead, so every letter stays editable: its shape, its lighting and above all its colours, without re-rendering anything.",
+      concept:
+        "The letters lean on each other the way the words do. TO BE sits large and heavy on the top line, WITH YOU is tighter below, and the shapes touch and tuck behind one another so the phrase reads as one warm cluster rather than a line of type.",
+      edit:
+        "Each letter is drawn as a centre line and swept into a rounded tube: thicker strokes for TO BE, thinner for WITH YOU. The stacking order is set by hand so some letters pass in front and some behind, and each outline is traced into a smooth vector silhouette that clips its own lighting.",
+      motion:
+        "A script builds the master file. Each of the 11 letter groups holds the same eight layers: the vector silhouette, a gradient flow map, the editable colour gradient map, form shading on multiply, a soft key light, a colour bounce and studio highlights on screen, and contact shadows with ambient occlusion on multiply, plus a soft drop shadow. The light passes are rendered from each letter's own depth, so the shading follows the shape of the tube.",
+      color:
+        "Every letter has its own four or five stop gradient, from pink and coral to teal, sky blue and violet, so neighbouring letters always contrast. Because colour is a gradient map over neutral lighting, any letter can be recoloured in seconds. A finishing group adds vibrance and a contrast curve over the pure black background.",
+    },
+  },
+  {
     slug: "the-art-of-being-here",
     title: "The Art of Being Here",
     subtitle: "Don't wait to experience your life.",
