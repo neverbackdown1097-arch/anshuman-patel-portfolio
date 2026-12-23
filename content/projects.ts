@@ -253,6 +253,50 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "the-phantom-vibration",
+    title: "The Phantom Vibration",
+    subtitle: "Your phone didn't buzz. Your brain did.",
+    context: "Self-initiated motion design film",
+    date: "2026-12-24",
+    categories: ["Motion Graphics Design", "Video Essays", "Social Media Videos"],
+    format: "16:9",
+    duration: 55,
+    summary:
+      "A 55-second explainer about the buzz you feel when your phone never vibrated. It opens on the feeling, asks the viewer how often it happens to them, then follows the signal through the skin and into the brain to show how expectation can turn an ordinary sensation into a familiar alert. Built entirely in After Effects, with burned-in captions, narration and an original score, and cut for both 16:9 and 9:16.",
+    role: ["Concept and script", "Art direction", "Illustration", "Motion design", "Captions", "Music and sound design"],
+    tools: ["After Effects", "ExtendScript", "Node.js"],
+    credits: [
+      "Narration: synthetic voice (Microsoft neural voice)",
+      "Music and sound effects: original score generated from code, no samples or loops",
+      "Footage: two Mixkit stock clips (Mixkit Stock Video Free License)",
+      "Science: Rothberg et al. (2010, BMJ), Deb (2015, systematic review), Kruger & Djerf (2017). The brain, skin and layer diagrams are illustrations, not scans",
+      "Type: Clash Display, Satoshi and JetBrains Mono",
+      "1920 × 1080, 30 fps, captioned, mixed to -14 LUFS. Also delivered as a 9:16 reel",
+    ],
+    media: media("the-phantom-vibration", "Title card: PHANTOM in white over VIBRATION in grainy orange, inside a glowing cyan ring on a deep violet background", [
+      "The question: CHOOSE YOUR ANSWER above three cards, A once in a while, B several times a day and C almost every day, with A selected",
+      "THE SENSATION WAS REAL: a cross-section of skin with one receptor lit orange and a nerve running up to a glowing particle brain",
+      "YOUR BRAIN PREDICTS: three tilted glass layers labelled expectation, sensory input and perception, with orange and cyan lines meeting in the bottom layer",
+      "YOUR BRAIN DOESN'T JUST RECEIVE INFORMATION: a cyan-outlined head in profile with notification icons orbiting it",
+    ]),
+    story: {
+      overview:
+        "The Phantom Vibration is a self-initiated short about a feeling almost everyone with a phone knows: the buzz in your pocket that turns out to be nothing. It explains why it happens without overstating the science.",
+      challenge:
+        "Explain a perception effect in under a minute, keep it engaging enough to work as a social post, and stay honest. Researchers have linked phantom vibrations with smartphone dependence, attention and expectation, but the exact mechanism is still being studied. So the narration says the brain can and may, never that it does. It makes no claims about addiction or a single responsible brain area, and the brain scenes carry an on-screen “illustration, not a brain scan” label.",
+      concept:
+        "Start with the feeling, not the fact. A person at a desk feels a buzz, checks the phone and finds nothing. The film then asks the viewer how often that happens to them, shows the phone was never vibrating, and only then names the effect. The answer comes back at the end as a comment prompt: how often does your phone ghost you?",
+      edit:
+        "Seven beats over 55 seconds: the experience, the question, the mystery, the reveal, the explanation, the bigger message and the call to action. The A, B, C quiz runs on a countdown so the viewer actually answers. The pace slows for the title and the three-layer explanation, and captions follow the narration phrase by phrase with key words coloured by meaning.",
+      motion:
+        "Everything is drawn and animated in After Effects, built from a script with no templates or plug-ins. The skin is a layered cross-section with several kinds of receptor and a nerve that carries the signal to a brain made of flowing particle lines. Expectation and sensory input stream into it from opposite sides, then three glass layers in 3D space show prediction, input and perception combining. Two stock clips, real hands on a dark phone and a commuter checking his screen, ground the opening and the bigger message, and his profile becomes the silhouette that the notifications orbit.",
+      sound:
+        "The original score is synthesised from scratch as low E minor drones. One low vibration sound is the motif, and it is only ever heard with the orange 'phantom' picture, never with the real phone, so the audio tells the same story as the colour. Clicks, blips, whooshes and glitches are tied to the picture.",
+      color:
+        "Colour carries the meaning for the whole film: cyan #00E5FF is what the skin really reports, orange #FF6B35 is what the brain expects (the phantom), and purple #7846E8 is the brain itself. Everything sits on near-black #080A12 and deep violet, so the three signals are always readable.",
+    },
+  },
+  {
     slug: "the-stroop-effect",
     title: "The Stroop Effect",
     subtitle: "Your brain just failed a simple test.",
