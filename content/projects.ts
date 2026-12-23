@@ -253,6 +253,48 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "smma-youtube-intro",
+    title: "SMMA YouTube Intro",
+    subtitle: "A plain talking head, rebuilt as a 33-second hook.",
+    context: "YouTube intro edit on supplied talking-head footage",
+    date: "2026-12-22",
+    categories: ["Motion Graphics Design", "Kinetic Typography", "Social Media Videos"],
+    format: "16:9",
+    duration: 33,
+    summary:
+      "A 33-second motion-graphics intro for a long-form YouTube video about growing a social media marketing agency. One locked-off talking-head shot becomes a fast, layered hook: the speaker is cut out of his room so big type can sit behind him, revenue cards and counters animate on his words, and he multiplies into a crowd on MILLIONS. Delivered as the intro and as the full 14-minute video with the new intro cut in.",
+    role: ["Editing", "Motion design", "Kinetic typography", "Rotoscoping", "Sound design and mix"],
+    tools: ["HyperFrames", "GSAP", "FFmpeg", "Node.js"],
+    credits: [
+      "Talking-head footage and voice: supplied raw footage, not filmed by me",
+      "Music bed: original, synthesised for this edit",
+      "Sound effects: Pixabay (Pixabay Content License)",
+      "1920 × 1080, 30 fps. Also delivered as the full 14:08 video with the new intro",
+    ],
+    media: media("smma-youtube-intro", "I MADE OVER $3M+ with SMMA: huge white type behind a man at a podcast microphone, his head breaking through the letters, on a dark blue background", [
+      "Raw footage to final edit: the original bright room shot beside the finished frame, where the speaker is cut out and $3M+ sits behind him",
+      "MILLIONS with your agency: the speaker in front of four blue-tinted copies of himself",
+      "GROWING MY OWN AGENCY: an animated revenue card reading $150K per month with a rising curve, beside the speaker in a rounded window",
+      "IMPOSSIBLE to FAIL: giant type behind the speaker's head, with FAIL struck through in red",
+    ]),
+    story: {
+      overview:
+        "This is a motion-graphics intro for a long-form YouTube video on building a social media marketing agency. The goal was to turn the first 33 seconds of a single-camera talking head into a hook that holds viewers past the opening.",
+      challenge:
+        "The raw shot is one static frame of a man at a microphone in a bright room, for the whole intro. Every number and promise he says had to become something to look at, without covering his face or fighting his delivery, and the new intro had to drop back into the original 14-minute video seamlessly.",
+      concept:
+        "Make his claims physical. The room darkens into a deep blue and red set so the type can glow, and the graphics live in the same space as him: $3M+ and IMPOSSIBLE sit behind his head, the revenue card and the seven-step chart slide in beside a framed window of him, and the word MILLIONS literally multiplies him.",
+      edit:
+        "Every graphic is timed to his words from a word-level transcript, so a number lands as he says it. The beats run from the $3M+ claim and the time promise, through the $0 to $150K a month growth story and the start, scale and sustain path, to a seven-figure counter, the seven steps, and the three pillars of mindset, marketing and life setup, ending on IMPOSSIBLE to FAIL. The speaker moves between full frame and a rounded window so the layout changes without a cut.",
+      motion:
+        "Built as an HTML composition in HyperFrames and animated with GSAP. The speaker is separated from his room with a machine-learning person matte, refined with a guided filter, and the microphone arm is masked by hand so it stays in front of the type. The cutout gives three layers, graphics behind him, him, and graphics in front, plus four copies of him for the clone moment. Odometer-style digit rolls, a drawing revenue curve, a countdown dial and a perspective grid floor carry the numbers.",
+      sound:
+        "His voice is left at its original level. Under it sits an original synthesised music bed, ducked by the voice with a sidechain compressor, and a sparse layer of whooshes, pops, pings and bass hits on the graphic beats.",
+      color:
+        "The bright room is pulled down to a dark navy set lit by electric blue #2F7DFF and a touch of red #FF2D4A, echoing the blue and red lamps already in his shot. Type is white with a cool chrome sheen, so the numbers read instantly against the dark ground.",
+    },
+  },
+  {
     slug: "the-phantom-vibration",
     title: "The Phantom Vibration",
     subtitle: "Your phone didn't buzz. Your brain did.",
