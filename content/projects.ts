@@ -253,6 +253,56 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "create-exploded-type",
+    title: "Create",
+    subtitle: "One word, pulled apart into six floating plates.",
+    context: "Self-initiated typographic artwork",
+    date: "2026-12-24",
+    categories: ["Poster & Print Design"],
+    kind: "design",
+    format: "4:5",
+    duration: 0,
+    summary:
+      "A 3D typographic poster: the word CREATE split into its six letters, each one a thin white plate stacked in depth and seen from a low angle, so every letter throws its shadow onto the one below. Built and rendered in Blender, entirely from a Python script.",
+    role: ["Art direction", "Typography", "3D modelling", "Lighting", "Blender scripting"],
+    tools: ["Blender", "Python"],
+    credits: [
+      "Canvas: 3200 × 4000 px at 300 dpi, rendered with a transparent background",
+      "Letterforms: outlines from the Arial Black typeface",
+      "Rendered in Blender Cycles. No stock imagery",
+    ],
+    media: design(
+      "create-exploded-type",
+      {
+        width: 2400,
+        height: 3000,
+        alt: "Create: the letters C, R, E, A, T and E stacked from top to bottom as thin white plates seen from a low angle on black, each letter casting a soft grey shadow onto the one below it",
+      },
+      "Create: the word CREATE as six thin white letter plates stacked in depth on black",
+      [
+        "Process board: three versions side by side, sliced letter blocks, thicker stacked plates and the final thinner plates, above a close-up of the bevelled plate edges and the shadows falling between letters",
+        "Detail: the C and R, the curve of the C casting its shadow across the R",
+        "Detail: the E and A, the triangular counter of the A cut through the plate with a shadow across it",
+        "Detail: the T and the final E, long white strokes edged in charcoal with soft shadows across them",
+      ],
+      "jpg",
+    ),
+    story: {
+      overview:
+        "Create is a self-initiated typographic poster. The word is taken apart letter by letter and stacked in space, so you read it from top to bottom through layers of light and shadow.",
+      challenge:
+        "Pulling a word apart usually makes it harder to read. The letters had to separate far enough to feel three-dimensional, and still read as CREATE at a glance from across a room.",
+      concept:
+        "Each letter becomes a flat plate floating above the next, like sheets lifted off a stack of paper. Seen from a low, side-on angle, the plates stretch into long, sharp shapes, and the gaps between them fill with shadow.",
+      edit:
+        "It took three versions. The first sliced my own drawn letters into horizontal bands and scattered the blocks, which looked sculptural but no longer read as a word. The second traced Arial Black outlines and stacked whole letters as plates. The final version cuts the plates to under half that thickness and narrows the light so the shadows are crisper.",
+      motion:
+        "A Python script builds the whole scene in Blender: it turns each outline into a thin plate with a small bevel, gives the top faces a white material and the edges a charcoal one, and stacks the six plates at equal steps. An orthographic camera looks across them at 15 degrees, and the script frames it automatically so the word fills the 4:5 poster.",
+      color:
+        "Strictly black and white. A single sun lights the plates, a little soft so each letter casts a blurred grey shadow onto the next, with just enough fill light to keep the shadows from going black. The render has a transparent background, and the poster sets it on near-black.",
+    },
+  },
+  {
     slug: "smma-youtube-intro",
     title: "SMMA YouTube Intro",
     subtitle: "A plain talking head, rebuilt as a 33-second hook.",
