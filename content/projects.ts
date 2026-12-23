@@ -297,6 +297,49 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "karna-the-man-the-world-never-understood",
+    title: "Karna",
+    subtitle: "The man the world never understood.",
+    context: "Self-initiated animated story film",
+    date: "2026-12-23",
+    categories: ["Cinematic Storytelling", "Motion Graphics Design", "Social Media Videos"],
+    format: "16:9",
+    duration: 60,
+    summary:
+      "A 60-second animated retelling of Karna from the Mahabharata: abandoned at birth, judged for where he came from, crowned by Duryodhana, and loyal to him even after learning he was the eldest Pandava. Original characters drawn in the profile style of Indian miniature painting, staged in depth in After Effects, with narration, captions and an original raga-based score. Delivered in 16:9 and 9:16.",
+    role: ["Concept and script", "Art direction", "Character design", "Illustration", "Animation", "Captions", "Music and sound design"],
+    tools: ["After Effects", "ExtendScript", "Node.js"],
+    credits: [
+      "Narration: synthetic voice (Microsoft neural voice)",
+      "Music and sound effects: original score synthesised from code, no samples or loops",
+      "Story follows the traditional account of the Mahabharata. The opening battlefield and the two paths are symbolic images, and the film quotes no scripture",
+      "Type: Cinzel Decorative, Cormorant Garamond and Poppins",
+      "1920 × 1080, 30 fps, captioned. Also delivered as a 9:16 reel",
+    ],
+    media: media("karna-the-man-the-world-never-understood", "WOULD YOU BETRAY THE ONE WHO BELIEVED IN YOU? in gold beside Karna, seen from behind in a crimson cape, facing an army at sunset", [
+      "BORN WITH GREATNESS: the infant Karna asleep in a woven basket on the river, wearing his golden armour and earrings",
+      "Karna with his bow in a golden arena, framed by light, watched by a row of silhouetted figures",
+      "ONE UNBREAKABLE BOND: Duryodhana crowning Karna king of Anga, the two in profile under a glowing golden mandala",
+      "LOYALTY: Karna between two paths on a dusk battlefield, the Pandavas on one side and Duryodhana on the other",
+    ]),
+    story: {
+      overview:
+        "Karna is a self-initiated short that retells one of the most debated lives in the Mahabharata in a single minute, and ends by handing the question to the viewer.",
+      challenge:
+        "Tell a story that spans a whole life in 60 seconds without losing its weight, stay faithful to the traditional account, and build every character, place and sky from scratch with no stock artwork, so the faces hold up in close-up and stay consistent from the river to the battlefield.",
+      concept:
+        "The film opens on the question, Would you betray the one who believed in you?, then answers it with his life: born with greatness, raised without royal recognition, judged for his birth, accepted by one person. When Kunti reveals the truth, the screen splits into two paths, identity on one side and loyalty on the other, and it closes on Loyalty or dharma? What would you have chosen?",
+      edit:
+        "Seven beats timed to the narration: the question, the river, the arena, the crowning, the revelation, the choice and the close. Gold title cards carry the key words of each beat, and the captions follow the narration phrase by phrase with names picked out in gold. The film ends on black with one line, so the question is left with the audience.",
+      motion:
+        "Every figure is original art drawn in the strict-profile tradition of Indian miniature painting, with painted volume, embossed metal and rim light. One head drawing is shared across portraits and full figures, so Karna's face is the same in every scene. Each element is a separate transparent layer, staged in depth in After Effects with light rays, haze and a glowing mandala for the crowning. After the meeting with Kunti he wears plain bronze, because he has given away his divine armour and earrings.",
+      sound:
+        "The original score is synthesised from scratch with Sa on D. The dark flat second of raga Bhairav carries the question and the rejection, warm open notes carry the river and the crown, and both come together at the end.",
+      color:
+        "Sunset gold and crimson for Karna's world, cool blue dusk for the meeting where Kunti tells him the truth, and painted skies lit from a low sun. The type is set in carved gold so it sits inside the picture like an inscription.",
+    },
+  },
+  {
     slug: "the-stroop-effect",
     title: "The Stroop Effect",
     subtitle: "Your brain just failed a simple test.",
