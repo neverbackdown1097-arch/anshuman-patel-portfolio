@@ -253,6 +253,56 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "echo-tunnel",
+    title: "Echo",
+    subtitle: "One word, repeated until it becomes a tunnel.",
+    context: "Self-initiated typographic artwork",
+    date: "2026-12-24",
+    categories: ["Poster & Print Design"],
+    kind: "design",
+    format: "9:16",
+    duration: 0,
+    summary:
+      "A vertical 3D typographic poster: the word ECHO lines all four walls of a tunnel, ring after ring, each ring turned slightly further than the last so the walls twist into a vortex and fade into black. Built and rendered in Blender, entirely from a Python script.",
+    role: ["Art direction", "Typography", "3D modelling", "Shading", "Blender scripting"],
+    tools: ["Blender", "Python"],
+    credits: [
+      "Canvas: 2160 × 3840 px, 9:16",
+      "Letterforms: outlines from the Poppins ExtraBold typeface",
+      "Rendered in Blender Cycles. No stock imagery",
+    ],
+    media: design(
+      "echo-tunnel",
+      {
+        width: 1620,
+        height: 2880,
+        alt: "Echo: a tunnel seen straight down its length, its four walls covered in repeating white ECHO lettering that twists into a spiral and fades into a black centre",
+      },
+      "Echo: white ECHO lettering lining a twisting tunnel that fades into black",
+      [
+        "Process board: the tunnel built up in four stages, one ring of letters, ten rings, sixty rings fading with depth, and the final version with each ring turned 4.5 degrees, above a close-up of the raised letters on the floor",
+        "Detail: the centre of the tunnel, rows of letters twisting into a black vortex",
+        "Detail: the lower left corner, rows of O and sideways H letters on the wall meeting ECHO on the floor",
+        "Detail: the upper right corner, large mirrored E and C letters on the ceiling above a wall of Os and sideways Hs",
+      ],
+      "jpg",
+    ),
+    story: {
+      overview:
+        "Echo is a self-initiated typographic poster. A single word repeats down the walls of a tunnel until it stops being a word and becomes a space you look into, like a sound bouncing away into the distance.",
+      challenge:
+        "Hundreds of copies of one word can easily turn into noise. The image needed one clear focal point, and ECHO still had to read instantly at the front of the frame, in a tall format made for a phone screen.",
+      concept:
+        "The idea is the word acting out its own meaning. Each ring of letters is a repeat of the one before, a little further away, a little dimmer and turned a little further round, so the word seems to travel away from you and fade, the way an echo does.",
+      edit:
+        "The letters are traced from Poppins ExtraBold and set out evenly along each wall of a tall rectangular tunnel shaped to the 9:16 frame. Sixty rings run back from the camera, and each one turns 4.5 degrees more than the last, which bends the straight corridor into a spiral. The camera is tilted 2 degrees so the frame doesn't feel too perfectly mechanical.",
+      motion:
+        "A Python script builds the whole scene in Blender: it extrudes each letter into a raised plate, sets the word along all four walls and repeats it ring by ring down the tunnel. There are no lights at all. Every surface glows by itself, and its brightness is worked out in the shader from its distance to the camera.",
+      color:
+        "Strictly black and white. The shader fades each ring smoothly from white at the front to black in the distance, so the tunnel's depth comes from brightness alone. The letter edges glow at only 5% brightness, just enough to give the type a thin, readable thickness, and the background is near-black.",
+    },
+  },
+  {
     slug: "create-exploded-type",
     title: "Create",
     subtitle: "One word, pulled apart into six floating plates.",
