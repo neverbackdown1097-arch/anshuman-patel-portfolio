@@ -253,6 +253,48 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "codevibe-energy-ident",
+    title: "Codevibe Energy Ident",
+    subtitle: "A spark of light, condensed into a logo.",
+    context: "Logo animation for Codevibe",
+    date: "2026-12-26",
+    categories: ["Motion Graphics Design", "Brand Films"],
+    format: "16:9",
+    duration: 10,
+    summary:
+      "A 10-second logo animation for Codevibe. A single point of light rushes into a hyperspace tunnel, bursts into a ring of living blue plasma and collapses in a flash. Thousands of particles then condense into the Codevibe mark, and a beam of light writes the wordmark beside it. Built in After Effects from a script, with an original sound design.",
+    role: ["Concept", "Art direction", "Logo animation", "After Effects scripting", "Sound design"],
+    tools: ["After Effects", "ExtendScript", "Python"],
+    credits: [
+      "Client: Codevibe",
+      "Logo: Codevibe's official vector logo, used unaltered in its exact brand colours",
+      "Sound: original sound design synthesised in Python, no samples or stock audio",
+      "1920 × 1080, 30 fps, 10 seconds",
+    ],
+    media: media("codevibe-energy-ident", "The final Codevibe lockup: the blue asterisk mark beside the white codevibe wordmark, centred on a deep navy-black background with a soft blue glow", [
+      "The rush: streaks of blue, cyan and teal light racing past the camera inside a hyperspace tunnel",
+      "The plasma ring: a churning ring of electric blue energy with arcs and sparks, floating in dark space",
+      "The condense: the Codevibe asterisk mark forming from a cloud of glowing particles as the plasma dissolves around it",
+      "The write-on: the mark in place while a bright beam of light writes the first letters of the codevibe wordmark",
+    ]),
+    story: {
+      overview:
+        "The Codevibe Energy Ident is a short logo animation for Codevibe. In ten seconds it turns a single spark into raw energy, then gathers all of that energy into the brand's logo.",
+      challenge:
+        "A logo ident has seconds to make an impression, and the logo has to stay exactly on brand. The effects could be as wild as they liked, but the mark and wordmark had to land crisp, in their exact colours and proportions, with nothing distorted.",
+      concept:
+        "Energy becoming order. The film starts with something small and fast, grows into something raw and uncontrolled, then pulls all of that chaos into one clean shape. It suggests a company that takes big, messy energy and turns it into something precise.",
+      edit:
+        "Four beats in ten seconds: first light, the hyperspace rush, the living plasma ring, then the reveal. A short inhale before the flash sets up the logo, the mark lands first and big at the centre, then it slides into the final lockup as the wordmark is written left to right. The last two seconds hold on the clean logo.",
+      motion:
+        "Everything is generated from ExtendScript in After Effects. The tunnel is made of real 3D strips with the camera flying inside them, and the plasma ring is built in 3D from layered filaments, threads and dust, with electric arcs riding around it and shock fronts rippling outward. A particle twin of the logo, thousands of points choreographed with expressions, condenses into the asterisk, and each arm of the mark grows out from its centre along its own true axis. One light sweep drives the wordmark matte, the glow and the particles together. The energy and glow sit underneath, and the official logo sits on top, untouched.",
+      sound:
+        "The original sound design is synthesised in Python and follows the picture beat for beat: a small glass tone for the first light, a hyperspace rush of noise bands opening with speed, a beating low hum with soft crackle for the plasma, and an inhale before the reveal. The logo lands on a warm brand chord of open fifths in D major, with a shimmer of light as the wordmark is written.",
+      color:
+        "Graded to the brand: shadows stay pure black, mid-tones sit in Codevibe blue and highlights lift to cyan, with only small touches of teal in the tunnel. Because the whole film lives in the logo's own blues, the final lockup feels like where all that energy was always heading.",
+    },
+  },
+  {
     slug: "love-kinetic-type",
     title: "Love",
     subtitle: "Four bounces, four letters, one word filled with light.",
