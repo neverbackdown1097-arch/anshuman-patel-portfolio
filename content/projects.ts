@@ -282,7 +282,7 @@ export const projects: Project[] = [
         "Photo to final edit: the original dark studio photograph beside the finished golden portrait",
         "Detail: her face, with a soft warm key on one side and the shadow side kept open",
         "Detail: the parting and crown, with the golden rim light running along the hair",
-        "Detail: long strands over the black shirt, each catching its own highlight",
+        "Detail: the golden rim along her shoulder, with backlit hair falling over it",
       ],
       "jpg",
     ),
@@ -294,7 +294,7 @@ export const projects: Project[] = [
       concept:
         "One warm source from behind and to the left. It lights the studio wall, wraps around her hair as a golden rim and catches the edge of her shoulder, while a soft warm key keeps the face as the calmest part of the image.",
       edit:
-        "The subject is separated from the backdrop, so the wall can be replaced with a warm studio light falloff. The light passes were generated with Python from the photo's own masks and strand directions and then placed in Photoshop as screen layers: hair glow, a golden rim, sheen on the lengths, individual strand highlights, backlit flyaways and a shoulder rim. In the v2 smooth pass, the skin is smoothed with an edge-aware filter that keeps the fine pore layer, and the hair is smoothed along the strands, never across them.",
+        "The subject is separated from the backdrop, so the wall can be replaced with a warm studio light falloff. The light passes were generated with Python from the photo's own masks and strand directions and then placed in Photoshop as screen layers: hair glow, a golden rim, sheen on the lengths, individual strand highlights, backlit flyaways and a shoulder rim. The skin is smoothed with an edge-aware filter that keeps the fine pore layer, and the hair is smoothed along the strands, never across them. In the final v3 pass the lower hair is brought down: the golden sheen on the lengths is cut back, a curve lowers the exposure of the hair below the shoulders, and a multiply layer tones down one hot strand on the left, so the light stays on the face and the top of the head.",
       motion:
         "The file is built by an ExtendScript into six numbered groups: background, retouch, exposure and key light, golden rim and hair light, colour grade, and finish. The original photo stays at the bottom untouched, with Camera Raw as an editable smart filter above it. Every curve, light pass and grade step is a named layer with its own mask, so each one can be tuned on its own.",
       color:
