@@ -86,7 +86,7 @@ export function ThreeDSection({ projects }: { projects: Project[] }) {
             <p className="label text-dim">More 3D work</p>
             <ul className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {rest.map((p) => (
-                <li key={p.slug}>
+                <li key={p.slug} className="min-w-0">
                   <Link href={`/work/${p.slug}`} className="group flex items-center gap-4 border border-line p-3 transition-colors hover:border-bone/40">
                     <span className="relative aspect-video w-28 shrink-0 overflow-hidden bg-ink">
                       <Image src={p.media.poster} alt="" fill sizes="112px" className="object-cover" />

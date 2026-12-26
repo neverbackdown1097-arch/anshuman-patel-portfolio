@@ -253,6 +253,49 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "why-cant-you-forget-someone",
+    title: "Why Can't You Forget Someone?",
+    subtitle: "The psychology of missing someone who is no longer yours.",
+    context: "Self-initiated motion design film",
+    date: "2026-12-26",
+    categories: ["Motion Graphics Design", "3D Animation", "Social Media Videos"],
+    format: "16:9",
+    duration: 77,
+    summary:
+      "A 77-second reflective explainer on why some people stay on your mind long after they've gone. Glowing contour-line heads, threads of light between two people, an empty chair, a tunnel of memory fragments and a lone figure on a road carry the story from the first jolt of a reminder to letting go. Built entirely in code with HyperFrames, Three.js and GSAP, with narration, captions and an original piano and strings score.",
+    role: ["Concept and script", "Art direction", "3D motion design", "Typography", "Captions", "Music and sound design"],
+    tools: ["HyperFrames", "Three.js", "GSAP", "Node.js"],
+    credits: [
+      "Narration: synthetic voice (Microsoft Edge \"Ava\")",
+      "Music: original score composed in code. Piano: Salamander Grand Piano by Alexander Holm (CC BY 3.0). Violin and cello: tonejs-instruments samples",
+      "Sound effects and all artwork made in code for this film. No stock footage, photos, templates or outside 3D software",
+      "Type: Sofia Sans and Sofia Sans Semi Condensed (SIL OFL)",
+      "1920 × 1080, 30 fps, captioned. Also composed separately as a 9:16 reel",
+    ],
+    media: media("why-cant-you-forget-someone", "Cover: THE PSYCHOLOGY OF MISSING SOMEONE. in white and gold type beside a glowing teal contour-line head, with gold threads of light and small memory cards streaming into it on a dark navy background", [
+      "FAMILIAR ROUTINES.: two contour-line heads, one teal and one gold, facing each other and joined by hundreds of threads of light",
+      "YOU MISS THE PERSON.: an empty wooden chair under a single spotlight inside a gold-framed screen",
+      "YOU CAN REMEMBER.: the words floating at the mouth of a spiralling tunnel made of teal, violet and gold memory fragments",
+      "YOU CAN MISS SOMEONE…: a lone figure standing at the end of a glowing grid road under a warm, hazy sky",
+    ]),
+    story: {
+      overview:
+        "Why Can't You Forget Someone? is a self-initiated short about a feeling almost everyone knows: being fine, until one small thing brings a person back. It explains gently why that happens, then turns towards moving on without having to forget.",
+      challenge:
+        "The subject is tender, so the film needed warmth without melodrama and psychology without overclaiming. The narration talks about the mind learning someone's presence and routines, and says memories don't simply disappear when a relationship changes, rather than pointing to one brain chemical or circuit. It also had to work as a calm LinkedIn film and a fast Instagram reel.",
+      concept:
+        "Two figures tell the story. A contour-line head lights up when a memory arrives, and a second head joined to it by threads of light shows how closely we learn another person. What's missing is shown as objects: an empty chair for the person, a speech bubble for the little jokes, a calendar for the future you imagined. At the end, the threads give way to a single figure standing on the road ahead.",
+      edit:
+        "Seven scenes in 77 seconds, all timed from the narration: the hook, the trigger (one song, one place), how the mind learns a person, the things you miss, the turn, acceptance and the question. Words build in 3D and shatter as each idea passes, and the captions highlight key words. It ends by asking what hurts more, the person or the memories, and invites the viewer to answer in the comments.",
+      motion:
+        "Every shape, letter and particle is made in code. HyperFrames composes each scene in HTML with GSAP timing, and Three.js runs inside its WebGL canvas for the depth, camera moves, light and lens. A shared kit builds the 3D letters that form and break apart, the contour-line figures, the particle pathways and the memory fragments. The landscape and vertical versions are composed separately rather than cropped from one another.",
+      sound:
+        "The original score is composed in code and played on recorded instruments, a grand piano with violin and cello, so it feels human rather than synthetic. It reads the same cues as the picture, so musical moments land with the words, and the narration sits clearly on top of the music and effects.",
+      color:
+        "Deep navy throughout, with teal for the mind and the present and warm gold for memories and the other person. Violet threads link the two. In the final scenes the palette warms into a hazy amber sky, so the film ends in light instead of dark.",
+    },
+  },
+  {
     slug: "procrastination",
     title: "Procrastination",
     subtitle: "Your brain is tricking you into putting it off.",
