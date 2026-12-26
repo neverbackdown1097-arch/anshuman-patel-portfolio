@@ -253,6 +253,49 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "procrastination",
+    title: "Procrastination",
+    subtitle: "Your brain is tricking you into putting it off.",
+    context: "Self-initiated motion design film",
+    date: "2026-12-26",
+    categories: ["Motion Graphics Design", "3D Animation", "Social Media Videos"],
+    format: "16:9",
+    duration: 75,
+    summary:
+      "A 75-second 3D explainer on why we put things off. A blank page sits at the centre of every scene while phones, clocks, LATER loops and a glowing escape door pull attention away, then the film turns to three small steps for getting started. Every object is a native shape or text layer, extruded and lit in After Effects' Advanced 3D renderer, with narration, burned-in captions and a 9:16 cut.",
+    role: ["Concept and script", "Art direction", "3D motion design", "Typography", "Captions", "Sound edit and mix"],
+    tools: ["After Effects", "ExtendScript", "Node.js", "Python"],
+    credits: [
+      "Narration: synthetic voice, generated locally",
+      "Music: \"Cinematic\" by atlasaudio and \"Cinematic\" by the_mountain (Pixabay), edited to picture",
+      "Sound effects: two impact samples by dariocoiro and lordsonny (Pixabay); all other sounds synthesised for the film",
+      "Type: Satoshi (Indian Type Foundry)",
+      "1920 × 1080, 30 fps, captioned, mixed to -14 LUFS. Also delivered as a 9:16 reel",
+    ],
+    media: media("procrastination", "Cover: WHY AREN'T YOU STARTING? in white and red 3D type beside a blank white page in front of a yellow clock, with notification cards floating around it on a dark navy background", [
+      "The excuse loop: I'LL START TOMORROW at the centre of spinning rings of the word LATER in red, yellow and white, with a phone and a play button caught in the orbit",
+      "The two roads: inside a violet head outline, a glowing yellow escape door and a thin grey path to a checked task, under the words STRESS, BOREDOM, UNCERTAINTY and FEAR OF GETTING IT WRONG",
+      "The cost: DELAY → MORE PRESSURE in red and white 3D type over a red clock, the blank page and a swarm of task cards closing in",
+      "The way out: 01 — START SMALL. beside the page on a glowing platform, with three blue steps rising from one small cyan block",
+    ]),
+    story: {
+      overview:
+        "Procrastination is a self-initiated short explainer. It takes something everyone does and shows it as a little 3D world: a blank page you should be working on, and everything else in the room competing to pull you away from it.",
+      challenge:
+        "Explain the psychology in 75 seconds without overclaiming, and make it work as both a LinkedIn film and an Instagram reel. The narration says procrastination is sometimes about feelings rather than the task, and that a small first step can help, not that it always will. The head and its two roads are labelled on screen as a visual metaphor, not a brain scan.",
+      concept:
+        "The blank page is the main character. It appears in every scene: ticking against a deadline clock, ignored for a phone and one more video, trapped inside a ring of LATERs, and finally resting on a platform as the first small step. The colours carry the meaning: crimson for pressure and avoidance, amber for urgency and easy relief, violet for what happens in your head, and cyan for awareness and action.",
+      edit:
+        "The film moves in three acts. First the excuses pile up fast, cut to the narration. Then it slows down to explain that we avoid the feeling, not the task, and that avoidance only buys temporary relief. Finally the colour flips from navy to teal for three numbered steps: start small, remove one distraction, work for five minutes. It ends on START BEFORE YOU FEEL READY and a question to the viewer: what are you putting off right now? The captions follow the voice word by word and light up key words in their colour.",
+      motion:
+        "Everything is built from ExtendScript into a layered After Effects project with no footage, photos, imported 3D models or Cinema 4D. Each scene has a 3D comp with its own objects, lights and camera, and a second comp that adds sky, glow, particles and blur around it. Painted light rooms light and shade the objects. Advanced 3D has no motion blur or lens blur, so motion blur is added in the final comp and depth of field is faked with blurred bokeh layers.",
+      sound:
+        "Two cinematic tracks are edited to the picture. A tense cue in F sharp minor runs under the excuses and is cut dead as everything collapses. A hopeful track in its relative major takes over for the solution, timed so its fullest moment lands as the word START comes back together. Two impact samples and effects synthesised for the film are tied to the picture, and the narration is equalised and de-essed, then mixed to -14 LUFS.",
+      color:
+        "The first two acts sit on deep navy so the crimson, amber and violet type and objects stand out. The solution moves to a deep teal with cyan highlights, so the change in mood is felt before it is explained. The blank page stays a soft warm white throughout.",
+    },
+  },
+  {
     slug: "echo-tunnel",
     title: "Echo",
     subtitle: "One word, repeated until it becomes a tunnel.",
