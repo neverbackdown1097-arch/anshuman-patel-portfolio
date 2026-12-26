@@ -253,6 +253,47 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "love-kinetic-type",
+    title: "Love",
+    subtitle: "Four bounces, four letters, one word filled with light.",
+    context: "Self-initiated kinetic typography piece",
+    date: "2026-12-26",
+    categories: ["Kinetic Typography", "Motion Graphics Design", "Social Media Videos"],
+    format: "9:16",
+    duration: 8,
+    summary:
+      "An 8-second vertical kinetic type piece. LOVE draws itself in thin outlines, then a glowing ball flies in from in front of the camera, swings round and bounces once on each letter. Every landing fills that letter with solid white light until the whole word glows. Built in After Effects from a script, with an original sound design generated from the ball's own path.",
+    role: ["Concept", "Letterform design", "Animation", "After Effects scripting", "Sound design"],
+    tools: ["After Effects", "ExtendScript", "Python"],
+    credits: [
+      "Letterforms: drawn as custom geometry for this piece, no typeface",
+      "Sound: original sound design synthesised in Python from the animation's own motion, no samples or stock audio",
+      "1080 × 1920, 30 fps, 8 seconds",
+    ],
+    media: media("love-kinetic-type", "LOVE in solid glowing white letters, the O a perfect circle and the V notched into the top, centred on black", [
+      "Path plan: the ball's flight drawn as a chain of gold circles, sweeping in large from the lower right, looping up the left side and hopping across the outlined L, O, V and E before curling away",
+      "The draw-on: LOVE half-built in thin white outlines, each letter tracing out from a single point",
+      "First bounce: the L filled solid white while the ball springs up off it, trailing a thin ribbon of light",
+      "Second bounce: the ball lands on top of the O and a liquid wave of white spreads down through the letter",
+    ]),
+    story: {
+      overview:
+        "Love is a short, self-initiated kinetic type piece: one word, one ball and eight seconds. It is made for a phone screen and built to feel more like a small physical event than a title animation.",
+      challenge:
+        "With only a word, a ball and a black background, there is nothing to hide behind. The motion itself had to carry the whole piece, so the flight, the timing of each bounce and the way the light fills the letters all had to feel physically right.",
+      concept:
+        "Love fills you up one moment at a time. The word starts empty, just thin outlines, and each touch of the ball fills one more letter with light, so the word only becomes whole once every letter has been touched.",
+      edit:
+        "The ball's path is planned in Python first: where it enters, how it loops and the exact spot it lands on each letter, including dropping into the notch of the V. Those key points are written straight into After Effects, so the four landings fall at fixed beats between about 3.4 and 5.2 seconds. The camera starts slightly off to one side and eases round to a dead-centre front view as the word completes.",
+      motion:
+        "Everything is built from ExtendScript, with no plug-ins or templates. The letters are drawn as custom shapes. Each outline traces out from one point in both directions, and each landing triggers a small spring in the letter, a burst of sparks and a liquid wavefront that fills the letter outward from the point of contact. The ball moves in 3D with ballistic easing and trails tapered ribbons that sample its own past path, plus a fine dust of stardust. A brighter rim on each outline shows only where the ball passes nearby. Real motion blur and a layered optical bloom finish the image.",
+      sound:
+        "The original sound design is generated in Python from the animation's own data. A whoosh follows the ball's speed, depth and position across the stereo field. The outlines draw on with a fine glassy shimmer, one voice per letter. Each landing plays the next note of a rising D major arpeggio (D, F sharp, A and the D above) as a soft sub thump, a felt-and-glass bell and a liquid fill, while a warm pad adds a chord tone for every filled letter. A riser leads into the final bloom, all inside a long, dark reverb.",
+      color:
+        "Pure white on black. The light carries everything: outlines stay thin and dim, the ball and its trails glow, and each filled letter blooms brighter until the finished word shines against the dark.",
+    },
+  },
+  {
     slug: "why-cant-you-forget-someone",
     title: "Why Can't You Forget Someone?",
     subtitle: "The psychology of missing someone who is no longer yours.",
