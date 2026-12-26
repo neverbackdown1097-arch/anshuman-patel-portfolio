@@ -253,6 +253,55 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "golden-editorial",
+    title: "Golden Editorial",
+    subtitle: "A dark studio portrait, lit in gold.",
+    context: "Self-initiated retouching and relighting study",
+    date: "2026-12-26",
+    categories: ["Photo Manipulation", "Poster & Print Design"],
+    kind: "design",
+    format: "4:5",
+    duration: 0,
+    summary:
+      "A warm editorial portrait built in Photoshop from a dark, low-key studio photograph. The black backdrop becomes a glowing amber studio wall, her hair is backlit with a golden rim and sheen, and the skin is smoothed while its texture is kept.",
+    role: ["Art direction", "Retouching", "Relighting", "Colour grading", "Photoshop scripting"],
+    tools: ["Photoshop", "Camera Raw", "ExtendScript", "Python"],
+    credits: [
+      "Original photograph: Kirill Balobanov on Unsplash",
+      "Canvas: 2508 × 3135 px, 16-bit layered file in six numbered groups",
+    ],
+    media: design(
+      "golden-editorial",
+      {
+        width: 2400,
+        height: 3000,
+        alt: "Golden Editorial portrait: a young woman with long hair looking into the camera, her hair backlit in warm gold against a glowing amber studio backdrop",
+      },
+      "Golden Editorial: a woman with long backlit hair on a warm amber backdrop",
+      [
+        "Photo to final edit: the original dark studio photograph beside the finished golden portrait",
+        "Detail: her face, with a soft warm key on one side and the shadow side kept open",
+        "Detail: the parting and crown, with the golden rim light running along the hair",
+        "Detail: long strands over the black shirt, each catching its own highlight",
+      ],
+      "jpg",
+    ),
+    story: {
+      overview:
+        "Golden Editorial is a personal Photoshop study: a moody studio portrait on black turned into a warm, glowing editorial frame without losing the original mood.",
+      challenge:
+        "The original is lit by one soft light on a pure black backdrop, so most of the hair and shirt sink into shadow. The aim was to bring in warmth and a sense of backlight, as if a golden lamp sat behind her, while the face, eyes and skin still looked real.",
+      concept:
+        "One warm source from behind and to the left. It lights the studio wall, wraps around her hair as a golden rim and catches the edge of her shoulder, while a soft warm key keeps the face as the calmest part of the image.",
+      edit:
+        "The subject is separated from the backdrop, so the wall can be replaced with a warm studio light falloff. The light passes were generated with Python from the photo's own masks and strand directions and then placed in Photoshop as screen layers: hair glow, a golden rim, sheen on the lengths, individual strand highlights, backlit flyaways and a shoulder rim. In the v2 smooth pass, the skin is smoothed with an edge-aware filter that keeps the fine pore layer, and the hair is smoothed along the strands, never across them.",
+      motion:
+        "The file is built by an ExtendScript into six numbered groups: background, retouch, exposure and key light, golden rim and hair light, colour grade, and finish. The original photo stays at the bottom untouched, with Camera Raw as an editable smart filter above it. Every curve, light pass and grade step is a named layer with its own mask, so each one can be tuned on its own.",
+      color:
+        "A split-tone curve gives chocolate shadows and amber highlights, with a colour balance layer for an amber bias and a selective colour layer that keeps the skin clean and neutralises blue in the shirt. A gradient map adds a light amber palette, then a soft contrast roll-off, a multiply vignette, fine film grain, a highlight bloom and gentle high-pass sharpening finish it.",
+    },
+  },
+  {
     slug: "codevibe-energy-ident",
     title: "Codevibe Energy Ident",
     subtitle: "A spark of light, condensed into a logo.",
