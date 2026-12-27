@@ -253,6 +253,49 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "sri-lanka-moving-postcards",
+    title: "Moving Postcards from Sri Lanka",
+    subtitle: "An island, sent one postcard at a time.",
+    context: "Self-initiated travel film",
+    date: "2026-12-28",
+    categories: ["Travel Films", "Motion Graphics Design", "Social Media Videos"],
+    format: "9:16",
+    duration: 22.5,
+    summary:
+      "A 22.5-second vertical travel film that turns aerial footage of Sri Lanka into moving postcards: cards slide in behind a rotoscoped temple spire, a departure-board title settles into SRI LANKA, a strip of nine postcards opens to full frame and a 3D gallery pushes into the hill train on Nine Arch Bridge. Built in After Effects from script and cut on a 100 BPM grid.",
+    role: ["Concept", "Edit", "Motion design", "Rotoscoping", "Colour grade", "Sound design"],
+    tools: ["After Effects", "ExtendScript", "Python"],
+    credits: [
+      "Footage: 24 aerial clips from Pexels by Eslam Mohammed Abdelmaksoud, Malik Cil, 7 Zelenskij, Chanaka Herath and Igor Deshkin",
+      "Music: \u201cDrawing the Sky\u201d (Mixkit)",
+      "Sound effects: Mixkit",
+      "Type: Anton and Satoshi",
+      "1080 \u00d7 1920, 24 fps, After Effects",
+    ],
+    media: media("sri-lanka-moving-postcards", "Moving postcards from SRI LANKA in red type above Sigiriya rock at sunrise, with \u201cwish you were here.\u201d and a 7\u00b0N 81\u00b0E postmark", [
+      "Tall postcards of the coast, Nine Arch Bridge, the Sigiriya terraces and a waterfall slotted in behind the white spiral spire of Ambuluwawa",
+      "SRI LANKA in red departure-board type over a strip of footage, labelled 01 / 09, the indian ocean",
+      "A 3D gallery of white-bordered postcards at different depths: Ella's cliffs, a rocky shore, the Sigiriya terraces and a jungle valley",
+      "A red and green train crossing the stone arches of Nine Arch Bridge in the jungle, captioned the hill train, nine arch bridge, ella",
+    ]),
+    story: {
+      overview:
+        "A self-initiated short travel film for Reels and Shorts. Instead of a run of drone shots, Sri Lanka arrives as a set of moving postcards: framed pieces of footage that slide, stack and open up, until the last one becomes the whole screen.",
+      challenge:
+        "Aerial travel footage is everywhere, and a montage of beautiful shots alone rarely stops anyone scrolling. The film had to say Sri Lanka within a few seconds, show a lot of the island in 22 seconds, and still feel designed rather than stitched together from stock.",
+      concept:
+        "Postcards from the island. Every place is a card, and each one has a small lowercase label: the indian ocean, the highlands, galle fort, the falls. The film closes the way a postcard does, with \u201cwish you were here.\u201d and a postmark stamped with the island's coordinates, 7\u00b0N 81\u00b0E.",
+      edit:
+        "Nine scenes on the music's 100 BPM grid, where one beat is 0.6 seconds. Six cards arrive on the half beats behind the Ambuluwawa spire, the frame collapses to a line on the music's breath, and the title lands on the hit. Then a strip of nine postcards moves one card per beat while it grows to full frame, a 3D gallery tracks past the cards and pushes into the train, the turquoise coast assembles from five slices, and Sigiriya at sunrise closes the film.",
+      motion:
+        "The whole film was laid out by an ExtendScript file in After Effects. The spire is rotoscoped so the postcards can pass behind it: its edges were measured frame by frame in Python and written back as After Effects mask keyframes. The title flips through letters like a departure board before settling, the strip's counter and place names tick over with each card, and the gallery is a real 3D camera moving past tilted cards at different depths, with motion blur.",
+      sound:
+        "\u201cDrawing the Sky\u201d from Mixkit, edited so the title and the finale land on its two hits. Every sound effect is placed from the animation's own keyframes: a slide for each postcard, ticks as the title letters flip, whooshes as cards cross the lens, wind, surf and a passing train under each place, and a low hit with a ring-out at the end.",
+      color:
+        "Twenty-four clips from different drones were balanced shot by shot: casts neutralised, mid-tones matched and saturation lifted slightly, with a little warmth, so the island reads as one trip. Red Anton type, the colour of a postage stamp, sits against the greens and blues, with clean white Satoshi captions and a light film grain over everything.",
+    },
+  },
+  {
     slug: "your-phone-and-boredom",
     title: "Your Phone and Boredom",
     subtitle: "Why does doing nothing feel so uncomfortable?",
