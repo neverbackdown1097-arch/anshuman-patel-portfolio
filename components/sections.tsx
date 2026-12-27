@@ -7,6 +7,8 @@ import { ContactForm } from "./contact-form";
 import { ContactDirect, InquireButton, ProcessSteps, ScrollMarquee } from "./sections-client";
 import Image from "next/image";
 import Link from "next/link";
+import { accentLast } from "./accent";
+import { CollectionCards } from "./collection-page";
 import { CurrencyProvider, CurrencyToggle, Money } from "./currency";
 
 /*
@@ -14,21 +16,6 @@ import { CurrencyProvider, CurrencyToggle, Money } from "./currency";
  * rhythm, and the asymmetric 12-column editorial grid starts at lg (1024px).
  */
 
-/** Last word of a headline line, set in the orange italic serif. */
-function Accent({ line }: { line: string }) {
-  const words = line.split(" ");
-  const last = words.pop()!;
-  return (
-    <>
-      {words.join(" ")}{" "}
-      <span className="font-serif normal-case italic tracking-normal text-signal">{last.toLowerCase()}</span>
-    </>
-  );
-}
-
-function accentLast(lines: readonly string[]) {
-  return lines.map((line, i) => (i === lines.length - 1 ? <Accent key={i} line={line} /> : line));
-}
 
 export function ShowreelSection() {
   const reel = site.showreel;
@@ -93,7 +80,16 @@ export function WorkSection() {
           </Link>
         </Reveal>
       </div>
-      <WorkGrid projects={publishedProjects} />
+      <WorkGrid projects={publishedProjects.filter((p) => p.kind !== "design").slice(0, 8)} filters={false} />
+      <div className="mt-24 md:mt-32">
+        <div className="mb-8 flex flex-wrap items-baseline justify-between gap-4 md:mb-10">
+          <h3 className="label text-dim">Browse by discipline</h3>
+          <Link href="/work" className="label link-underline text-bone/85">
+            All {publishedProjects.length} projects →
+          </Link>
+        </div>
+        <CollectionCards />
+      </div>
     </section>
   );
 }

@@ -38,14 +38,14 @@ function layout(items: Project[]) {
   return out;
 }
 
-export function WorkGrid({ projects }: { projects: Project[] }) {
+export function WorkGrid({ projects, filters = true }: { projects: Project[]; filters?: boolean }) {
   const [filter, setFilter] = useState<Filter>("All");
   const visible = filterProjects(projects, filter);
   const slots = layout(visible);
 
   return (
     <div>
-      <FilterBar projects={projects} value={filter} onChange={setFilter} />
+      {filters && <FilterBar projects={projects} value={filter} onChange={setFilter} />}
       <ul className="mt-10 grid grid-cols-1 gap-x-[clamp(1.25rem,3vw,3.5rem)] gap-y-14 md:mt-14 md:grid-cols-2 md:gap-y-20 lg:mt-16 lg:grid-cols-12 lg:gap-y-28">
         <AnimatePresence mode="popLayout" initial={false}>
           {visible.map((p, i) => (

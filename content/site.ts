@@ -297,11 +297,12 @@ export const site = {
   },
 } as const;
 
-/** Navigation. Hash links point at sections on the home page. */
+/** Navigation. The work has its own pages; hash links point at sections on the home page. */
 export const navItems = [
-  { label: "Work", href: "/#work" },
+  { label: "Videos", href: "/videos" },
+  { label: "Kinetic Type", href: "/kinetic-typography" },
+  { label: "Design", href: "/design" },
   { label: "3D", href: "/#three-d" },
-  { label: "Design", href: "/#graphic-design" },
   { label: "Shop", href: "/#shop" },
   { label: "About", href: "/#about" },
   { label: "Services", href: "/#services" },

@@ -50,7 +50,7 @@ export default function Home() {
       <SkillsMarquee />
       <WorkSection />
       <ThreeDSection projects={publishedProjects.filter((p) => p.categories.includes("3D Animation"))} />
-      <GraphicDesignSection projects={publishedProjects.filter((p) => p.kind === "design")} />
+      <GraphicDesignSection projects={publishedProjects.filter((p) => p.kind === "design")} limit={8} />
       {products.map((p) => (
         <ProductFeature key={p.slug} p={p} />
       ))}

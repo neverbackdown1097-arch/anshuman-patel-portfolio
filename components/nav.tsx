@@ -95,10 +95,10 @@ export function Nav() {
 
         <div className="hidden items-center gap-10 md:flex">
           <Availability className="hidden xl:flex" />
-          <ul className="flex items-center gap-5 lg:gap-8">
+          <ul className="flex items-center gap-3.5 lg:gap-8">
             {navItems.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} className="label link-underline py-1 text-bone/85 hover:text-bone">
+                <Link href={item.href} className="label link-underline whitespace-nowrap py-1 text-bone/85 hover:text-bone">
                   {item.label}
                 </Link>
               </li>
@@ -134,7 +134,7 @@ export function Nav() {
             role="dialog"
             aria-modal="true"
             aria-label="Site menu"
-            className="fixed inset-0 flex flex-col bg-ink md:hidden"
+            className="fixed inset-0 flex flex-col overflow-y-auto bg-ink md:hidden"
             initial={{ clipPath: "inset(0% 0% 100% 0%)" }}
             animate={{ clipPath: "inset(0% 0% 0% 0%)" }}
             exit={{ clipPath: "inset(0% 0% 100% 0%)" }}

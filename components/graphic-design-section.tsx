@@ -11,8 +11,10 @@ import { CurrencyProvider, Money } from "./currency";
  * design gets a large editorial card; the disciplines and a link to the
  * design rates follow.
  */
-export function GraphicDesignSection({ projects }: { projects: Project[] }) {
-  if (!projects.length) return null;
+export function GraphicDesignSection({ projects: all, limit }: { projects: Project[]; limit?: number }) {
+  if (!all.length) return null;
+  // The home page shows the newest few; the full set lives on /design.
+  const projects = limit ? all.slice(0, limit) : all;
   const tall = projects.filter((p) => isVertical(p.format));
   const wide = projects.filter((p) => !isVertical(p.format));
   // Two designs: a portrait/landscape editorial split. Three or more: a
@@ -117,8 +119,8 @@ export function GraphicDesignSection({ projects }: { projects: Project[] }) {
             <Link href="/#design-rates" className="label inline-flex items-center gap-3 bg-bone px-5 py-3.5 text-ink transition-colors hover:bg-signal">
               See design rates <span aria-hidden>→</span>
             </Link>
-            <Link href="/work" className="label link-underline text-bone/85">
-              All work →
+            <Link href="/design" className="label link-underline text-bone/85">
+              All {all.length} designs →
             </Link>
           </Reveal>
         </div>

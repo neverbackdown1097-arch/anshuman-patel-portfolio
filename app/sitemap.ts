@@ -8,6 +8,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: site.url, lastModified: latest, changeFrequency: "monthly", priority: 1 },
     { url: `${site.url}/work`, lastModified: latest, changeFrequency: "monthly", priority: 0.9 },
+    ...["videos", "kinetic-typography", "design"].map((s) => ({
+      url: `${site.url}/${s}`,
+      lastModified: latest,
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
+    })),
     ...products.map((p) => ({
       url: `${site.url}/products/${p.slug}`,
       lastModified: latest,
