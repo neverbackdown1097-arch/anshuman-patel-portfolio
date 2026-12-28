@@ -253,6 +253,50 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "the-paradox-of-choice",
+    title: "The Paradox of Choice",
+    subtitle: "Why more options can make choosing harder.",
+    context: "Self-initiated 3D motion design explainer",
+    date: "2026-12-28",
+    categories: ["Motion Graphics Design", "3D Animation", "Video Essays", "Kinetic Typography"],
+    format: "16:9",
+    duration: 86,
+    summary:
+      "An 86-second 3D motion graphics film about choice overload. One small orange ball stands for the decision: it bursts into a hundred options, becomes a play button in a tunnel of nearly 400 posters, tries path after path, loses its colour to doubt and finally walks through a single door. Drawn entirely in code in one Three.js scene, with no stock footage or images.",
+    role: ["Script", "Art direction", "3D motion design", "Kinetic typography", "Sound design", "Edit"],
+    tools: ["HyperFrames", "Three.js", "GSAP", "Node.js"],
+    credits: [
+      "3D scenes, posters, figure and icons: made in code for this film, no outside images or footage. The poster titles are invented",
+      "Voiceover: synthetic voice (Microsoft Brian)",
+      "Music: \u201cCinematic\u201d by The Mountain, cut into six sections on the bar",
+      "Sound effects: boom, hit, riser and whooshes from a sound library; every other effect synthesised for the film",
+      "Type: Schibsted Grotesk",
+      "1920 \u00d7 1080, 30 fps. Also composed separately as a 9:16 version for Instagram",
+    ],
+    media: media("the-paradox-of-choice", "TOO MANY CHOICES? in ivory 3D letters, the question mark's dot an orange ball, beside a small figure in a white coat at the mouth of a tunnel of blue posters", [
+      "EVALUATE built from its own letters standing on a blue bar chart, branching paths behind it and the orange ball at the end of the word",
+      "WHAT IF I CHOSE DIFFERENTLY? above a figure holding the ball in a dim room of plinths, with the options not taken rising as glass ghosts",
+      "3 OPTIONS, 3 COMPARISONS on ivory beside 24 OPTIONS, 276 COMPARISONS on blue, where lines join every pair of 24 objects",
+      "YOU NEED A DECISION. beside a single lit doorway at the end of a pale path, the small figure walking towards it with the orange ball",
+    ]),
+    story: {
+      overview:
+        "A self-initiated explainer on choice overload: why having a hundred options can leave you unable to choose any of them, and why even after choosing you may keep wondering about the ones you didn't pick.",
+      challenge:
+        "Choice overload is easy to overstate. The research is mixed: some studies find a strong effect, a well-known meta-analysis found an average close to zero, and later work shows it depends on the situation and the person. The film had to make the feeling vivid in 86 seconds and still say \u201ccan\u201d and \u201csometimes\u201d honestly, without turning the caveat into a footnote.",
+      concept:
+        "One small orange ball stands for the decision, and orange is used for nothing else. It starts the film, becomes the dot of every question mark and full stop, a play button, a fulcrum and a companion on a path, and finally rests as the last full stop. The colours have roles too: midnight for uncertainty, cobalt and silver for the options, ivory for the person and for clarity.",
+      edit:
+        "Seven scenes, each handing over to the next with a designed move: the burst, the wall of posters, the branching paths, the doubt, two worlds side by side, the clearing and the last line. The silences are planned as carefully as the lines: everything stops dead after \u201cunable to choose anything\u201d, the question \u201cwhat if I chose differently?\u201d is left hanging for five seconds, and the last line is read rather than spoken. The caveat is shown as well as said: on \u201cdepends on the situation and the person\u201d the 24 options are sorted into groups and someone with a clear preference picks at once.",
+      motion:
+        "Every scene is drawn in one Three.js canvas and animated with GSAP, then rendered to video with HyperFrames. Each verb acts itself out with its own letters: COMPARE balances like scales, EVALUATE becomes a bar chart, IMAGINE changes shape, REJECT falls like dominoes and REPEAT rolls like a drum. The 276 comparisons are plain arithmetic, every possible pair of 24, drawn as lines so you can see how fast they grow. The 16:9 and 9:16 versions are two separate compositions, not a crop: here the two worlds sit side by side and the door moves to the right of the type.",
+      sound:
+        "The material is the sound: options are wood and small clicks, the decision is a soft bell, doubt is glass, and weight is a low sub hit. Twenty clock ticks follow the hand through the twenty minutes, the dominoes go down in pitch and a counter ticks up to 276. The music is cut into six sections, each a whole number of bars from the last so the pulse never breaks. The voice sits 7 to 14 dB clear of everything else, and the mix is mastered to -14 LUFS.",
+      color:
+        "Midnight blue for uncertainty, cobalt and silver for the crowd of options, ivory for the person, and one orange for the decision. The film warms as the path opens, the door's light is held back so the walking figure stays readable, and it ends on ink and ivory.",
+    },
+  },
+  {
     slug: "sri-lanka-moving-postcards",
     title: "Moving Postcards from Sri Lanka",
     subtitle: "An island, sent one postcard at a time.",
