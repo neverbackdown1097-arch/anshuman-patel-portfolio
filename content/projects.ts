@@ -27,6 +27,7 @@ export const categories = [
   "3D Animation",
   "Video Essays",
   "UI & Web Design",
+  "Logo & Brand Identity",
   "Poster & Print Design",
   "Photo Manipulation",
 ] as const;
@@ -250,6 +251,55 @@ export const projects: Project[] = [
         "A 120 bpm track re-mapped to the edit — a pulse for the hook, a breakdown for the principles, a re-entry for the journey and a clean resolve on the logo — plus custom interface sounds for ticks, traces and confirmations.",
       color:
         "Codevibe's own navy, blue and teal. Soft glows and deep navy gradients keep it premium and readable at any size. Mastered in 4K.",
+    },
+  },
+  {
+    slug: "moonwalkeditor-orbit-identity",
+    title: "MOONWALKEDITOR — Orbit Logo",
+    subtitle: "An M, a play button and an orbit, in one mark.",
+    context: "Personal brand identity",
+    date: "2026-12-28",
+    categories: ["Logo & Brand Identity"],
+    kind: "design",
+    format: "16:9",
+    duration: 0,
+    summary:
+      "The official logo for MOONWALKEDITOR, Anshuman Patel's editing and motion design brand. A geometric M hides a play triangle in its left leg, and a tilted orbit ring cuts through the letter, so one mark says editor, video and moon at once. It is delivered as a full logo system: metallic and flat versions, a horizontal lockup, a small-size icon and Instagram profile pictures.",
+    role: ["Logo design", "Brand identity", "Illustrator scripting"],
+    tools: ["Illustrator", "ExtendScript", "Python"],
+    credits: [
+      "Master file: one Illustrator document with nine artboards, plus SVG and 3000 px PNG exports",
+      "Colours: Obsidian Black, Pure White and an Electric Silver metallic gradient",
+    ],
+    media: design(
+      "moonwalkeditor-orbit-identity",
+      {
+        width: 3840,
+        height: 2160,
+        alt: "MOONWALKEDITOR logo: a metallic silver M with a play triangle and a tilted orbit ring, above the MOONWALKEDITOR wordmark and a small four-point star, on black",
+      },
+      "MOONWALKEDITOR logo: a metallic M crossed by an orbit ring above the wordmark, on black",
+      [
+        "The symbol on its own: the metallic M, play triangle and orbit ring on black",
+        "Flat black primary logo on white, symbol above the MOONWALKEDITOR wordmark",
+        "Horizontal lockup in flat white: the symbol beside the wordmark, for headers and video end cards",
+        "Profile pictures at large, medium and small sizes, in metallic on black and flat black on white",
+      ],
+      "jpg",
+    ),
+    story: {
+      overview:
+        "MOONWALKEDITOR is the name Anshuman edits and designs under. The logo had to work as a channel avatar, a watermark on a reel and a title card at 4K, so it was built as a system rather than a single picture.",
+      challenge:
+        "Most editor logos lean on a literal play button or a film strip. The mark needed to be read as an M first, still hint at video and the moon, and stay clear when it shrinks to a profile picture a few millimetres wide.",
+      concept:
+        "The M is cut from straight bands. The counter of its left leg becomes a play triangle, and the right leg ends in a second, larger triangle pointing back towards it. A thin orbit ring, tilted about 26 degrees, passes in front of one band and behind another, so the M reads as a planet with a moon in orbit.",
+      edit:
+        "The geometry was worked out in Python first: the band widths, the gaps where the ring crosses the letter, the ring's tilt and taper, and the size of the play triangle. Each version was checked in proof sheets at full size and at small sizes before the final shapes were drawn in Illustrator.",
+      motion:
+        "An ExtendScript builds the master Illustrator file with nine named artboards: primary metallic, symbol metallic, horizontal metallic, flat white on black, flat black on white, flat symbol, flat horizontal, an Instagram version and a small-size icon. The same scripts export every SVG and PNG, plus this 3840 × 2160 portfolio cover. The small-size icon uses a thicker ring and simplified bands, so it holds up as a favicon. It is the icon in this site's browser tab and navigation.",
+      color:
+        "The palette is deliberately monochrome: Obsidian Black, Pure White and an Electric Silver gradient that gives the metallic versions a soft brushed-metal light across the bands. The flat one-colour versions are there for watermarks, print and anywhere a gradient would break.",
     },
   },
   {

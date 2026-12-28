@@ -41,10 +41,10 @@ export const collections: Collection[] = [
     label: "Design",
     headline: ["Still frames,", "strong ideas."],
     intro:
-      "Posters, key visuals, photo manipulation and web design. The same eye for composition, light and type that drives the films, held in a single frame.",
+      "Posters, key visuals, logo design, photo manipulation and web design. The same eye for composition, light and type that drives the films, held in a single frame.",
     seoTitle: "Design — Posters, Photo Manipulation & Web Design",
     description:
-      "Graphic design by Anshuman Patel: posters, key visuals, photo manipulation and web design built in Photoshop, each with process stills.",
+      "Graphic design by Anshuman Patel: posters, key visuals, logos, photo manipulation and web design built in Photoshop and Illustrator, each with process stills.",
     match: (p) => p.kind === "design",
   },
 ];

@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { navItems, site, socialLinks } from "@/content/site";
 import { EASE } from "./reveal";
+import { BrandMark } from "./brand-mark";
 
 export function Availability({ className = "" }: { className?: string }) {
   if (!site.availability.open) return null;
@@ -86,11 +87,14 @@ export function Nav() {
       <nav aria-label="Primary" className="shell flex h-[var(--nav-h)] items-center justify-between gap-6">
         <Link
           href="/"
-          className="relative z-10 font-display text-[1.05rem] tracking-[0.06em] text-bone"
+          className="relative z-10 flex items-center gap-2.5 font-display text-[1.05rem] tracking-[0.06em] text-bone"
           aria-label={`${site.name}, home`}
           onClick={() => setOpen(false)}
         >
-          <Wordmark />
+          <BrandMark className="h-[1.15em] w-auto shrink-0 md:max-lg:hidden" />
+          <span className="whitespace-nowrap">
+            <Wordmark />
+          </span>
         </Link>
 
         <div className="hidden items-center gap-10 md:flex">
