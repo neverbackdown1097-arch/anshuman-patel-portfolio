@@ -254,6 +254,51 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "the-zeigarnik-effect",
+    title: "The Zeigarnik Effect",
+    subtitle: "Why your brain hates unfinished stories.",
+    context: "Self-initiated motion design explainer",
+    date: "2026-12-28",
+    categories: ["Motion Graphics Design", "Video Essays", "Kinetic Typography"],
+    format: "16:9",
+    duration: 87,
+    summary:
+      "An 87-second psychology film about why unfinished things stay on your mind. A single line draws a circle and stops before it closes, then runs through an unsent message, a progress bar stuck at 87% and a call that keeps moving to next week, before the film turns: not every open loop needs closing. Made in code with animated, colour-coded captions and an original score.",
+    role: ["Script", "Art direction", "Motion design", "Kinetic typography", "Sound design", "Edit"],
+    tools: ["HyperFrames", "Three.js", "GSAP", "Node.js"],
+    credits: [
+      "Scenes, interface cards and type: made in code for this film, no stock footage or images",
+      "Voiceover: synthetic voice (Microsoft Brian Multilingual)",
+      "Music: original score written in code around a sampled piano, with pads, a low drone and soft pulses",
+      "Sound effects: boom, hit, riser and whooshes from a sound library; every other effect synthesised for the film",
+      "Type: Jost, with Nothing You Could Do for the handwriting and Bricolage Grotesque for the captions",
+      "Science: Zeigarnik (1927); Ghibellini & Meier (2025) meta-analysis",
+      "1920 \u00d7 1080, 30 fps. Also composed separately as 9:16 and 4:3 versions",
+    ],
+    media: media("the-zeigarnik-effect", "WHY DOES YOUR BRAIN REMEMBER WHAT YOU NEVER FINISHED? beside a white circle that stops just short of closing, its open end glowing amber, on black", [
+      "THIS WEEK, MAYBE: a dark calendar card where the amber CALL HOME task is dragged on to another day again",
+      "The loop of intention, interruption, unfinished memory and mental return, with CALL HOME and a progress bar at 87% caught inside",
+      "THE ZEIGARNIK EFFECT assembled from broken 3D letters, with one piece of the K still missing, above the name of psychologist Bluma Zeigarnik",
+      "NOT EVERYTHING NEEDS YOUR COMPLETION. on ivory, the O of COMPLETION left as an open ring",
+    ]),
+    story: {
+      overview:
+        "A self-initiated psychology explainer on the Zeigarnik effect: why an unfinished conversation, a half-done task or an unanswered question can keep pulling your attention back long after you have moved on.",
+      challenge:
+        "The effect is famous, but the evidence is mixed. Bluma Zeigarnik reported in 1927 that interrupted tasks were often recalled better, and a 2025 meta-analysis found no general memory advantage, only a tendency to go back to unfinished tasks. The film had to make the feeling recognisable and still say \u201ccan sometimes\u201d honestly, so it shows \u201cA tendency, not a rule\u201d on screen and labels its diagram \u201cIllustration of the idea, not study data\u201d.",
+      concept:
+        "One line draws a circle and stops before it closes, and that open ring carries the whole film. Colour has one job each: amber always means unresolved, blue means attention. Everyday open loops are drawn as interface cards: a \u201cWe need to talk\u2026\u201d message, a bar stuck at 87%, a notebook line that breaks off at \u201cI never got to say\u201d, and a calendar where \u201cCall home\u201d keeps sliding to another day.",
+      edit:
+        "Six scenes: the unfinished question, the story everyone recognises, the invisible loop, the discovery, the twist and the final message. The picture freezes for the discovery, the title assembles from broken letters with one piece missing, and that piece only locks in after the name Bluma Zeigarnik is spoken. In the twist the circle, bar, sentence and lines close in turn and light fills the frame, but the last O of COMPLETION stays open.",
+      motion:
+        "Every scene is drawn in a Three.js canvas inside a HyperFrames composition and animated with GSAP. The type is turned into 3D outlines in code, so letters can break, hold an open O or close a loop. Captions are a separate animated layer: key words are set in an amber block that stops short, a blue block for attention, or handwriting. The 16:9, 9:16 and 4:3 versions are composed separately: here the ring sits beside the type and the line travels sideways.",
+      sound:
+        "The score is written in code with a sampled piano, warm pads, a low drone and soft electronic pulses. It follows the film's idea: a phrase climbs to B, one note short of home, and stops there, and only resolves when a circle closes at 0:57.8 and again at 1:23.5. Effects are placed on the picture's own cues, the music ducks under the voice, and the mix is mastered to -14 LUFS.",
+      color:
+        "Near-black for the open loops, with amber for anything unresolved and blue for attention. When the loops close, the frame floods with ivory light and the type turns to ink, before the final message returns to dark.",
+    },
+  },
+  {
     slug: "moonwalkeditor-orbit-identity",
     title: "MOONWALKEDITOR — Orbit Logo",
     subtitle: "An M, a play button and an orbit, in one mark.",
