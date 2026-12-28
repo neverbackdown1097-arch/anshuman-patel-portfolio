@@ -254,6 +254,52 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "the-attention-economy",
+    title: "The Attention Economy",
+    subtitle: "Everyone wants a piece of your mind.",
+    context: "Self-initiated 3D motion design film",
+    date: "2026-12-29",
+    categories: ["Motion Graphics Design", "3D Animation", "Video Essays"],
+    format: "16:9",
+    duration: 62,
+    summary:
+      "A 62-second 3D film about what your attention is worth, and who is buying it. One red object stands for your attention and never leaves the frame: it is sold in a marketplace of screens, tracked by the algorithm, spent on the moments you miss, built into who you become, and finally handed back. Built entirely in code in Three.js and HyperFrames, with an original score.",
+    role: ["Concept", "Art direction", "3D motion design", "Typography", "Sound design", "Edit"],
+    tools: ["HyperFrames", "Three.js", "Node.js"],
+    credits: [
+      "Film, 3D scenes, type and animation: MOONWALKEDITOR, built in code for this film",
+      "Voiceover: synthetic voice (Microsoft Brian Multilingual)",
+      "Music: original score written in code. Piano samples: Salamander Grand Piano by Alexander Holm (CC BY 3.0)",
+      "Sound effects: mostly synthesised for the film; boom, hit and whooshes from Pixabay",
+      "Photographs inside the scenes: CC0 images from Wikimedia Commons and others, plus Unsplash and Pexels photos",
+      "Head form: MakeHuman base mesh (CC0)",
+      "Type: Bodoni Moda, Playfair Display, Manrope and Inter Tight",
+      "1920 \u00d7 1080, 30 fps. Also composed separately as 9:16 and 4:3 versions",
+    ],
+    media: media("the-attention-economy", "THE ATTENTION ECONOMY above a glass block holding a black-and-white eye with a phone feed reflected in it, a barcode wrapped around its base, on a white plinth", [
+      "A marketplace of phone screens, hearts and price tags, a 0.8 SEC tag hanging over the feed while a red dotted line runs through it",
+      "WATCH. in heavy 3D type beside a glass phone, its feed, heart and signal bars following a red dot along a black ribbon",
+      "A head built from photo fragments on a black stand, its cut-open band spelling ATTENTION between two red dots",
+      "YOUR ATTENTION. and YOUR CHOICE. either side of a porcelain eye whose pupil is the red sphere",
+    ]),
+    story: {
+      overview:
+        "A self-initiated 3D film on the attention economy: the idea that every pause, click and second of watching is a signal, and that what we give away is not only time but unfinished ideas, half-heard conversations and moments we were only present for on paper.",
+      challenge:
+        "Attention is invisible, and the easy picture for it is stock footage of people staring at phones. The film needed a single visual idea that could carry an abstract argument for a full minute, then end on a question rather than a lecture.",
+      concept:
+        "One rule holds the film together: a single red object is your attention, and it never leaves the frame. It gets sold, tracked, spent and buried, and in the end it is handed back. Everything else stays black, white and grey, so the red reads instantly, and the memories in the cost scene are the film's only warm colour.",
+      edit:
+        "Eight scenes, each handing over to the next through an object instead of a cut. An eye sealed in a glass block lands YOU ARE THE PRODUCT on the bass hit, and the camera dives through its barcode; the bars become shop walls that spell ATTENTION ECONOMY. PAUSE, CLICK, WATCH and RETURN act out the algorithm; an hourglass of moments dissolves into fragments that build a head cut open to ATTENTION, THOUGHTS and IDENTITY. It all comes apart until one red sphere is left, which becomes the pupil of a final eye and then lands in the play symbol of the MOONWALKEDITOR mark.",
+      motion:
+        "The 3D is real-time Three.js inside HyperFrames, rendered frame by frame. Soft shadows, depth of field and motion blur come from averaging many sub-frames per frame. Word timings drive both the animation and the captions. The 16:9, 9:16 and 4:3 versions each have their own camera path, word positions and object layout; nothing is cropped from another version. Here objects and words sit side by side and the camera moves sideways.",
+      sound:
+        "An original score written in code around a sampled piano, with sound design that is mostly synthesised. The music stops completely as the last red sphere is left, so the closing question is heard with no music under it. Mastered to -14 LUFS.",
+      color:
+        "A quiet porcelain palette of white, grey and black, so the single red object always leads the eye. The only warm tones are the photographs of the moments you miss.",
+    },
+  },
+  {
     slug: "the-zeigarnik-effect",
     title: "The Zeigarnik Effect",
     subtitle: "Why your brain hates unfinished stories.",
