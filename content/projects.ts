@@ -394,6 +394,55 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "red-cyan-portrait",
+    title: "Red / Cyan Portrait",
+    subtitle: "A warm available-light portrait, relit in two colours.",
+    context: "Self-initiated retouching and relighting study",
+    date: "2026-12-27",
+    categories: ["Photo Manipulation", "Poster & Print Design"],
+    kind: "design",
+    format: "4:5",
+    duration: 0,
+    summary:
+      "A dual-colour studio portrait built in Photoshop from a warm, available-light photograph. The bokeh background becomes a clean lavender-to-violet studio backdrop, and she is relit by two coloured lamps: electric cyan from the left, crimson from the right, with a soft neutral key keeping the face natural between them.",
+    role: ["Art direction", "Retouching", "Relighting", "Colour grading", "Photoshop scripting"],
+    tools: ["Photoshop", "ExtendScript", "Python"],
+    credits: [
+      "Original photograph: Ali Pazani on Unsplash",
+      "Canvas: 2000 \u00d7 2500 px, 16-bit layered file in nine numbered groups",
+    ],
+    media: design(
+      "red-cyan-portrait",
+      {
+        width: 2400,
+        height: 3000,
+        alt: "Red / Cyan Portrait: a young woman with long dark hair looking back over her shoulder, lit cyan from the left and red from the right against a lavender studio backdrop",
+      },
+      "Red / Cyan Portrait: a woman looking over her shoulder, split between cyan and red light on a lavender backdrop",
+      [
+        "Photo to final edit: the original warm photograph with bokeh lights beside the finished red and cyan portrait",
+        "Detail: her face, cyan on the near cheek, red along the far side and a soft neutral key in the middle",
+        "Detail: the parting and crown, where the cyan and red light meet across the hair",
+        "Detail: the long hair on the left, carrying the cyan lamp down its lengths",
+      ],
+      "jpg",
+    ),
+    story: {
+      overview:
+        "Red / Cyan Portrait is a personal Photoshop study: an over-the-shoulder portrait shot in warm available light, turned into a graphic two-lamp studio image while the face, eyes and skin still look real.",
+      challenge:
+        "The original is lit by soft warm light in front of a busy background of out-of-focus lamps, and her long hair blends into it. Coloured gels only look convincing if the light follows the shape of the face, hair and shoulder, so the lighting could not simply be a colour wash painted over the photo.",
+      concept:
+        "Two coloured lamps on either side of her: cyan from the left, red from the right. A soft key in the centre of the face keeps the skin close to neutral where the two colours meet, and a coloured rim on each edge separates her from a calm lavender-to-violet backdrop.",
+      edit:
+        "She is cut out with a soft hair matte, computed with closed-form matting in the band around the hair so fine strands and flyaways keep their edges. The light passes are generated in Python: the photo's own shading is evened out, the direction of the face and the rolled form of the hair are estimated from the image, and each lamp is applied with its own falloff and occlusion. The passes are placed in Photoshop as light layers, with skin corrections that neutralise yellow under the cyan light and keep the T-shirt a clean white. This second version softens the hair matte and the key light falloff for a more natural result.",
+      motion:
+        "An ExtendScript builds the file into nine numbered groups: subject, skin and cloth correction, soft key light, cyan light, red light, coloured rim light, background, contrast and colour grade, and finish. The original photo stays at the bottom untouched. Each lamp has its own mask, so the light can be reshaped by painting it, and every correction is a named layer.",
+      color:
+        "Electric cyan and crimson are separated with a selective colour layer, with cool violet shadows from a colour balance layer and a soft highlight roll-off on the contrast. A multiply vignette and fine film grain finish the image.",
+    },
+  },
+  {
     slug: "the-paradox-of-choice",
     title: "The Paradox of Choice",
     subtitle: "Why more options can make choosing harder.",
