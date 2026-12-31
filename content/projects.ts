@@ -254,6 +254,51 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "give-me-10-seconds",
+    title: "Give Me 10 Seconds",
+    subtitle: "The art of training your attention.",
+    context: "Self-initiated After Effects motion design film",
+    date: "2026-12-31",
+    categories: ["Motion Graphics Design", "Video Essays", "Social Media Videos"],
+    format: "9:16",
+    duration: 89,
+    summary:
+      "An 89-second vertical film that asks the viewer for ten seconds before they scroll, then uses them. Halfway through, the film stops explaining and runs a real ten-second breathing exercise, then turns the moment your mind wanders into the point: noticing and coming back is the practice. Designed and animated entirely in After Effects with built-in effects only.",
+    role: ["Art direction", "Motion design", "Kinetic typography", "Sound design", "Edit", "After Effects scripting"],
+    tools: ["After Effects", "ExtendScript"],
+    credits: [
+      "Design and animation: built in After Effects 2025 with built-in effects only. Interface cards, icons, neurons, sphere and diagrams are original shapes; no plugins, templates or generated video",
+      "Voiceover: synthetic voice (Microsoft Andrew Multilingual)",
+      "Music and sound effects: original, written in code for this film. Piano samples: Salamander Grand Piano by Alexander Holm (CC BY 3.0); strings: VSCO-2 Community Edition by Versilian Studios (CC0)",
+      "Photographs: CC0 images by Ali Inay, Ajith R N, Alvin Balemesa, Charos Pix and David Straight; anatomical plate by Johannes Sobotta (1909, public domain)",
+      "Type: Inter",
+      "Science: Petersen & Posner (2012), Hasenkamp et al. (2012), Lutz et al. (2008), Smallwood & Schooler (2015), Tang, H\u00f6lzel & Posner (2015) and others",
+      "1080 \u00d7 1920, 30 fps. Also composed separately as 16:9 and 4:3 versions",
+    ],
+    media: media("give-me-10-seconds", "GIVE ME 10 SECONDS. with the zero of the 10 formed by a glowing glass sphere, notification cards floating in the dark teal background", [
+      "FOCUS. and DISTRACTION. on a web of drawn neurons around the glass sphere, with a ring tracing the loop between them",
+      "JUST NOTICE YOUR BREATH. above the glass sphere counting down at 6, a teal ring closing around it",
+      "THE RETURN IS THE REP. in large white type over faint neuron lines, underlined in teal",
+      "NEUROPLASTICITY. under a fan of glowing pathways, labelled Conceptual illustration, not a brain scan, with the note Benefits depend on the type, duration and consistency of practice",
+    ]),
+    story: {
+      overview:
+        "A self-initiated motion design film about attention: not staying perfectly focused, but noticing when your mind wanders and guiding it back. It is built to be watched on a phone, by someone who is about to scroll past it.",
+      challenge:
+        "Most attention content tells you to focus. This film had to make the viewer actually do it for ten seconds inside a vertical feed, and it had to stay honest about the science. Mindfulness research shows small benefits that depend on the type, duration and consistency of practice, and one study found no structural brain change from an eight-week course, so the film never claims that ten seconds changes your brain, and says on screen that it won't reverse brain ageing.",
+      concept:
+        "A single glass sphere is your attention. It forms the zero of the 10 in the title, sits at the centre of the neuron web, becomes the breathing countdown and returns on the end card. Teal stands for focus and orange for distraction, so the loop between them reads at a glance.",
+      edit:
+        "Eight scenes: the hook, a wall of distractions that ends in sudden silence, how attention works, the exercise, redirection, neuroplasticity, life and the end card. The countdown runs for exactly ten seconds with no voice over it. Straight after, THE RETURN IS THE REP lands, and the end card asks how many times your mind wandered, then loops back into the first frame.",
+      motion:
+        "Everything is animated in After Effects, built with ExtendScript from a shared kit and finished by hand in the saved project. Headlines are live text layers with text animators; the countdown, ring and sphere all read from one exercise controller, and the orbiting notification cards are driven by flow, burst and dim controls. The neurons are labelled \u201cConceptual illustration, not a brain scan\u201d. The 9:16, 16:9 and 4:3 masters each hold their own versions of the eight scenes, composed separately for that shape.",
+      sound:
+        "An original score and effects written in code, using sampled piano, cello, viola and violins, with no loops or stock tracks. The distraction scene drops into silence before the explanation begins, and the voice stays quiet for the whole ten-second count so the viewer is left alone with their breath.",
+      color:
+        "Deep teal darkness with a glowing glass sphere, orange only for distraction, and warm real photographs (morning light, tea at a window, an evening sky) for the moments that make life meaningful.",
+    },
+  },
+  {
     slug: "the-attention-economy",
     title: "The Attention Economy",
     subtitle: "Everyone wants a piece of your mind.",
